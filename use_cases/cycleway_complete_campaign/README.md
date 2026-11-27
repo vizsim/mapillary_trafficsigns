@@ -1,12 +1,14 @@
 # Cycleway campaign — traffic signs
 
-**Last updated:** 2026-10-18
+**Last updated:** 2026-11-27
 
-Two independent pipelines share this folder; the filename prefix says which is which.
+Two independent pipelines use this folder: the MapRoulette notebook in it, and the weekly
+export for radinfra.de, whose code is [`../radinfra_export.py`](../radinfra_export.py) and
+whose output lands in `ts_output/`.
 The twin [`../cycleway_complete_marking_campaign/`](../cycleway_complete_marking_campaign/)
 does the same for bicycle symbols painted on the road.
 
-| | `maproulette_*` | `radinfra_*` |
+| | `maproulette_tasks.ipynb` | `../radinfra_export.py` |
 | --- | --- | --- |
 | **Produces** | tasks for MapRoulette challenge 52916 | GeoJSON and vector tiles for radinfra.de |
 | **Triggered by** | a human, when a new round is due | cron on the server, **Wednesdays 01:00 UTC** |
@@ -17,7 +19,7 @@ The logic of both lives in [`../cw_campaign.py`](../cw_campaign.py), the generic
 [`../campaign.py`](../campaign.py), which the
 [pedestrian-crossing campaign](../pedestrian_crossing_campaign/README.md) uses too, and the
 tiling for radinfra.de, shared with the twin, in [`../vectortiles.py`](../vectortiles.py).
-They are tested next to them in `../test_*.py`; the notebooks only call them. Why a function
+They are tested next to them in `../test_*.py`; the notebook and the export only call them. Why a function
 works the way it does is in its docstring.
 
 ---
@@ -45,23 +47,26 @@ last cell of the notebook, and `git diff`, show what changed.
 
 ---
 
-## `radinfra_*` — data for radinfra.de
+## `radinfra_export.py` — data for radinfra.de
 
 Publishes every cycling-related traffic sign. **Runs unattended in production.**
 
 ```text
 scripts/run_worker_with_vpn_ts.sh
   └─ scripts/run_mapillary_notebooks.sh ts
-       1. python3 -m mapillary_pipeline ts         (fetches the tiles)
-       2. radinfra_1_export.ipynb   →  ts_output/*.geojson.gz, README.md, signs_by_month.svg
-       3. radinfra_2_pmtiles.ipynb  →  ts_output/*.pmtiles   (tippecanoe, via ../vectortiles.py)
+       1. python3 -m mapillary_pipeline ts          (fetches the tiles)
+       2. python3 use_cases/radinfra_export.py ts   →  ts_output/: *.geojson.gz, *.pmtiles
+                                                        (tippecanoe, via ../vectortiles.py),
+                                                        README.md, signs_by_month.svg,
+                                                        signs_history.json
   └─ scripts/upload_outputs_to_b2.sh   →  data.vizsim.de
 ```
 
-If a step fails, nothing is uploaded and data.vizsim.de keeps last week's state. The run
-is logged in `logs/cron-ts.log`, the executed notebooks end up in
-`logs/executed/ts_*.ipynb`. A single state can be fetched again with
-`python3 -m mapillary_pipeline ts --bundesland DE-NW`.
+If a step fails, nothing is uploaded and data.vizsim.de keeps last week's state. Both
+steps log live into `logs/cron-ts.log`. A single state can be fetched again with
+`python3 -m mapillary_pipeline ts --bundesland DE-NW`, the export repeated with
+`python3 use_cases/radinfra_export.py ts` - both from the repo root. Until December 2026
+step 2 was the notebooks `radinfra_1_export` and `radinfra_2_pmtiles` under nbconvert.
 
 ---
 
@@ -69,7 +74,7 @@ is logged in `logs/cron-ts.log`, the executed notebooks end up in
 
 - **Never renumber the row index.** It becomes the `id` of each feature in the GeoJSON
   and the vector tiles, and radinfra.de depends on it. Tests pin this.
-- **`radinfra_1_export.ipynb` does not call `sync_features`.** On the server, step 1
+- **`radinfra_export.py` does not call `sync_features`.** On the server, step 1
   produces the parquets, so a sync would replace them with last week's copy from B2.
 
 ## Running it

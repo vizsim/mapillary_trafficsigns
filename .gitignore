@@ -35,7 +35,7 @@ output/mapillary_traffic-signs_*.parquet
 output/ml-ts_metadata.json
 use_cases/cycleway_complete_campaign/ts_output/
 use_cases/cycleway_complete_marking_campaign/mk_output/
-# Ausgeführte Notebook-Kopien und Lauf-Mitschriften (run_mapillary_notebooks.sh)
+# Run logs (cron-*.log, <pipeline>_run_latest.log)
 logs/
 
 # output/archive/*

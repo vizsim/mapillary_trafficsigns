@@ -64,7 +64,7 @@ def write_atomically(path: str, write) -> None:
     A process that dies while writing - mk runs have died at the memory limit -
     would otherwise leave a truncated file under the final name. A broken
     metadata file stops every later run when it is read, a broken parquet stops
-    radinfra_1_export, run after run. os.replace swaps the complete file in at
+    radinfra_export, run after run. os.replace swaps the complete file in at
     once, so `path` holds either the old or the new content.
 
     The suffix goes after the full name (`x.parquet.tmp`, not `x.tmp.parquet`):

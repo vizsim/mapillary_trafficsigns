@@ -133,7 +133,7 @@ def sync_features(folder, prefix=PREFIX_ZEICHEN, verbose=True):
     # Das Manifest mitspiegeln, sonst ist der lokale Stand in sich widersprueclich:
     # Parquets vom Server, Metadatendatei von irgendwann. Genau das war am
     # 20.09.2026 der Fall - Parquets vom 17.09., ml-mf_metadata.json vom 01.07.
-    # radinfra_1_export zieht aus dieser Datei das Datum fuer die veroeffentlichte README.
+    # radinfra_export takes the date for the published README from this file.
     manifest = folder / metadata_file
     tmp_manifest = manifest.with_name(metadata_file + ".tmp")
     tmp_manifest.write_text(json.dumps(metadata, indent=2, ensure_ascii=False), encoding="utf-8")

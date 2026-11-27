@@ -10,7 +10,7 @@
 set -euo pipefail
 cd /app
 
-echo "▶️  tippecanoe, called as radinfra_2_pmtiles calls it"
+echo "▶️  tippecanoe, called as the export calls it"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 tippecanoe --version 2>&1 | head -1
@@ -62,40 +62,32 @@ echo "tile 7/68/41 holds all $n points"
 echo "▶️  mapillary_pipeline"
 python3 -m mapillary_pipeline --help >/dev/null
 
-echo "▶️  nbconvert"
-jupyter nbconvert --version
+echo "▶️  radinfra_export"
+python3 use_cases/radinfra_export.py --help >/dev/null
 
-echo "▶️  imports of the campaign modules and the radinfra notebooks"
-python3 - <<'EOF'
-import ast
+echo "▶️  imports of the modules, and a chart drawn as the export draws it"
+python3 - "$tmp" <<'EOF'
 import importlib
-import json
 import sys
 from pathlib import Path
 
-# The notebooks find the modules through sys.path.insert(0, ".."), run from their
-# own directory - that is use_cases/.
+import pandas as pd
+
+# The export runs as use_cases/radinfra_export.py, so use_cases/ is on sys.path;
+# the campaign notebooks put it there with sys.path.insert(0, "..").
 sys.path.insert(0, "use_cases")
-
-modules = {p.stem for p in Path("use_cases").glob("*campaign.py") if not p.name.startswith("test_")}
-
-# Every import of the notebooks the runner executes, including those inside
-# functions (radinfra_2_pmtiles imports gzip, subprocess ... there).
-for notebook in sorted(Path("use_cases").glob("*/radinfra_*.ipynb")):
-    for cell in json.loads(notebook.read_text())["cells"]:
-        if cell["cell_type"] != "code":
-            continue
-        # IPython magics and shell lines are no Python.
-        source = "\n".join(l for l in "".join(cell["source"]).splitlines() if not l.lstrip().startswith(("%", "!")))
-        for node in ast.walk(ast.parse(source)):
-            if isinstance(node, ast.Import):
-                modules.update(alias.name for alias in node.names)
-            elif isinstance(node, ast.ImportFrom) and node.level == 0:
-                modules.add(node.module)
-
-for name in sorted(modules):
+modules = sorted(p.stem for p in Path("use_cases").glob("*.py") if not p.name.startswith("test_"))
+for name in modules:
     importlib.import_module(name)
-print(f"{len(modules)} modules import: {', '.join(sorted(modules))}")
+print(f"{len(modules)} modules import: {', '.join(modules)}")
+
+# The charts load matplotlib and seaborn only when they draw - here without a
+# display and without Jupyter, as on the server.
+import radinfra_export
+
+chart = Path(sys.argv[1]) / "chart.svg"
+radinfra_export.plot_markings_by_month(pd.DataFrame({"last_seen_at": ["2026-01-05", "2026-03-10"]}), chart)
+assert chart.read_bytes().startswith(b"<?xml")
 EOF
 
 echo "✅ worker image ok"
