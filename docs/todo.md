@@ -52,6 +52,7 @@ später = bewusst zurückgestellt, bis die übrigen Kampagnen umgestellt werden 
 | 29 | manby statt tippecanoe | ½ Tag | mittel | später, Vergleich ✅ 20.11. |
 | 30 | Server-Platte: Docker räumt nie auf | 30 min | hoch | ✅ 27.11. |
 | 31 | B2-Upload bei Störung einmal wiederholen | 30 min | mittel | ✅ 27.11. |
+| 32 | Notebooks abschaffen | 1½ Tage | mittel | P2, Schritt 1 ✅ 27.11. |
 
 ---
 
@@ -162,6 +163,8 @@ Offen:
   Aufgaben, sperrt die Oberfläche ihre Quell-URL (maproulette3,
   `isSourceReadOnly`). Der Serverbetrieb lohnt sich deshalb erst, wenn der
   Upload geht — bis dahin muss das Ergebnis über einen Push nach GitHub.
+- Seit #32 Schritt 1 hat das Worker-Image kein nbconvert mehr. Ein Kampagnenlauf
+  dort braucht vorher #32 Schritt 5 (Skripte statt Notebooks).
 
 ### 25. Feature-ID-Regel richtigstellen
 
@@ -182,10 +185,38 @@ eindeutig.
 - Danach angleichen: `cycleway_complete_campaign/README.md` („Before changing the
   code"), die Docstrings von `load_features`, `clip_to_boundary` und
   `filter_stable_signs` in `campaign.py`, die Testbeschreibungen in
-  `test_campaign.py` und die Zellen in beiden `radinfra_1_export`.
+  `test_campaign.py` und `radinfra_export.py` (bis 27.11. die Zellen in beiden
+  `radinfra_1_export`).
 - Sollen die Tiles ids tragen: tippecanoe mit `--convert-stringified-ids-to-numbers`
   (laut Durchsicht: schreibt den Index als MVT-id, die PMTiles werden gut 10 %
   größer).
+
+### 32. Notebooks abschaffen
+
+**Aufwand:** 1½ Tage gesamt · **Nutzen:** mittel · **Prio:** P2 — Schritt 1 ✅ 27.11.
+
+Am 27.11. lagen 14 Notebooks im Repo, in drei Gruppen: vier liefen wöchentlich auf
+dem Server, sieben Kampagnen laufen von Hand, drei sind Vorbereitung und Analyse.
+Plan:
+
+1. ✅ 27.11.: die vier Produktions-Notebooks (`radinfra_1_export`,
+   `radinfra_2_pmtiles`, ts und mk) sind `use_cases/radinfra_export.py ts|mk`, Ablauf,
+   Einstellungen und Meldungen wie gehabt. Auf denselben Eingaben byte-gleiche
+   GeoJSON, README, Historie und SVG, dekodiert gleiche PMTiles — lokal und im
+   Worker-Image. Jupyter steht nur noch in der dev-Gruppe: Das Image hat 33 statt 80
+   Pakete. Beide Schritte des Wochenlaufs schreiben live ins Cron-Log,
+   `logs/executed/` entfällt. `use_cases/test_radinfra_export.py` testet den ganzen
+   Export auf ein paar Punkten, ohne Netz. Auf Branch `refactor/radinfra-export`, nach
+   `main` erst nach den Läufen am 02./03.12. — die bringen schon drei Neuerungen.
+2. `0_prepare_osm_network` → Modul mit Kommandozeile; seine 8 Funktionen stehen im
+   Notebook. Dabei `set_date` aus einer Quelle statt aus 8 Notebooks.
+3. `analysis/analize_osm_ts` (einmalig 12/2025) per Tag `archive/…` aufbewahren und
+   löschen, dann `osm2geojson` raus. Entscheidung des Users offen.
+4. `0_prepare_tiles` (einmalig 12/2025, Ergebnis in `prep/tile_cache/`) als Skript
+   oder ebenfalls archivieren. Entscheidung offen.
+5. Die 7 `maproulette_tasks` als Skripte; die Grafiken als PNG, falls der User sie
+   beim Durchsehen einer Runde braucht (offen). Danach fallen nbstripout-Filter,
+   CI-Schritt und Jupyter ganz weg, und #23 wird ein Python-Aufruf.
 
 ---
 
@@ -448,6 +479,11 @@ laufen lassen. Fängt Import- und Pfadfehler, die die Unit-Tests nicht sehen.
 Seit #13 betrifft das nur noch die Kampagnen-Notebooks; der Kachelabruf ist
 ein Python-Aufruf mit eigenem Test. Ausbaustufe von #27, das nur prüft, ob im
 Image alles startet.
+
+Seit #32 Schritt 1 (27.11.) großteils erledigt: Der Export ist kein Notebook mehr,
+`test_radinfra_export.py` prüft ihn als Ganzes (ohne tippecanoe), und der Smoke-Test
+zeichnet im Image eine Grafik und kachelt eine dichte Kachel. Offen nur die
+Kampagnen-Notebooks, mit #32 Schritt 5.
 
 ### 28. mk nur noch monatlich
 
