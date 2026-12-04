@@ -24,6 +24,7 @@ import argparse
 import gc
 import glob
 import gzip
+import io
 import json
 import os
 import re
@@ -34,6 +35,8 @@ from datetime import datetime, timezone
 import geopandas as gpd
 import mercantile
 import pandas as pd
+import pyarrow as pa
+import pyarrow.parquet as pq
 
 from mapillary_tiles import COVERAGE_MAP_FEATURES, COVERAGE_TRAFFIC_SIGNS, fetch_tiles_with_retry
 
@@ -186,6 +189,126 @@ def finalize_metadata(path: str, incomplete: list[str], emit=print) -> None:
 # --- Export -----------------------------------------------------------------
 
 
+class ParquetStream:
+    """Tile GeoDataFrames in, one GeoParquet file out - a chunk at a time.
+
+    process_bundesland used to keep the GeoDataFrame of every tile and concat
+    them once all tiles were in: for the map features of DE-NW, 9.4 million
+    points in some 15,000 frames, and once more as the result of the concat. On
+    03.12.2026 that held 6.57 GB in a container capped at 6.5 GB, and it swapped.
+    Now at most `chunk_rows` rows wait in memory; then they go into the file as
+    one row group.
+
+    The chunks go into `<path>.parts.tmp`. commit() - once the caller has
+    decided the state is complete (the fail-ratio check) - copies them row group
+    by row group into `<path>.tmp` and puts that in place of `path`; discard()
+    drops both, and the previous file stays, as with write_atomically.
+
+    geopandas serialises each chunk itself (to_parquet into memory, read back),
+    so columns, types and the pandas metadata are what GeoDataFrame.to_parquet
+    writes. The GeoParquet "geo" metadata covers the whole file - bounding box
+    and geometry types of all chunks - so it is known only at the end. It has to
+    be in the Arrow schema, which a ParquetWriter fixes when it opens; hence the
+    copy, which costs seconds and holds one row group of Arrow data at a time.
+
+    A chunk missing a column gets nulls there, as pd.concat would fill in. A
+    column the first chunk did not have cannot be added to an open file: that
+    raises, the state is not exported, and the run fails visibly.
+    """
+
+    def __init__(self, path: str, chunk_rows: int = 500_000):
+        self.path = path
+        self.tmp_path = f"{path}.tmp"
+        self.parts_path = f"{path}.parts.tmp"
+        self.chunk_rows = chunk_rows
+        self.rows = 0  # rows added so far, buffered or written
+        self._buffer: list = []
+        self._buffered = 0
+        self._writer = None
+        self._schema = None
+        self._geo = None
+        self._bbox = None
+        self._geometry_types: set = set()
+
+    def add(self, gdf: gpd.GeoDataFrame) -> None:
+        self._buffer.append(gdf)
+        self._buffered += len(gdf)
+        self.rows += len(gdf)
+        if self._buffered >= self.chunk_rows:
+            self._flush()
+
+    def _flush(self) -> None:
+        if not self._buffer:
+            return
+        chunk = gpd.GeoDataFrame(pd.concat(self._buffer, ignore_index=True), crs=self._buffer[0].crs)
+        self._buffer.clear()
+        self._buffered = 0
+        raw = io.BytesIO()
+        chunk.to_parquet(raw, index=False)
+        del chunk
+        table = pq.read_table(raw)
+        del raw
+
+        geo = json.loads(table.schema.metadata[b"geo"])
+        if self._writer is None:
+            os.makedirs(os.path.dirname(self.path) or ".", exist_ok=True)
+            # "geo" describes the whole file, so it is set at commit().
+            self._schema = table.schema.with_metadata(
+                {k: v for k, v in table.schema.metadata.items() if k != b"geo"}
+            )
+            self._geo = geo
+            self._writer = pq.ParquetWriter(self.parts_path, self._schema)
+        else:
+            extra = sorted(set(table.schema.names) - set(self._schema.names))
+            if extra:
+                raise ValueError(f"{self.path}: column(s) {extra} not in the first chunk - cannot add them to the file")
+            for field in self._schema:
+                if field.name not in table.schema.names:
+                    table = table.append_column(field.name, pa.nulls(table.num_rows, field.type))
+            table = table.select(self._schema.names)
+        self._writer.write_table(table.cast(self._schema))
+
+        column = geo["columns"][geo["primary_column"]]
+        self._geometry_types.update(column.get("geometry_types", []))
+        if column.get("bbox"):
+            b = column["bbox"]
+            self._bbox = b if self._bbox is None else [
+                min(self._bbox[0], b[0]), min(self._bbox[1], b[1]), max(self._bbox[2], b[2]), max(self._bbox[3], b[3])
+            ]
+
+    def commit(self) -> None:
+        """Write what is left, finish the file and put it in place of `path`."""
+        self._flush()
+        if self._writer is None:
+            raise ValueError(f"{self.path}: no rows to write")
+        self._writer.close()
+        self._writer = None
+
+        column = self._geo["columns"][self._geo["primary_column"]]
+        column["geometry_types"] = sorted(self._geometry_types)
+        if self._bbox is not None:
+            column["bbox"] = self._bbox
+        schema = self._schema.with_metadata({**self._schema.metadata, b"geo": json.dumps(self._geo).encode()})
+        parts = pq.ParquetFile(self.parts_path)
+        with pq.ParquetWriter(self.tmp_path, schema) as writer:
+            for i in range(parts.num_row_groups):
+                writer.write_table(parts.read_row_group(i))
+        parts.close()
+        os.replace(self.tmp_path, self.path)
+        os.remove(self.parts_path)
+
+    def discard(self) -> None:
+        """Drop everything; `path` keeps what it had."""
+        self._buffer.clear()
+        self._buffered = 0
+        if self._writer is not None:
+            self._writer.close()
+            self._writer = None
+        for leftover in (self.parts_path, self.tmp_path):
+            if os.path.exists(leftover):
+                os.remove(leftover)
+
+
 def export_geodata(
     gdf: gpd.GeoDataFrame,
     pipeline: Pipeline,
@@ -195,6 +318,12 @@ def export_geodata(
     save_geojson_gz: bool = False,
     emit=print,
 ) -> None:
+    """Export one GeoDataFrame at hand, and stamp the state in the metadata.
+
+    The weekly run does not use it since December 2026: process_bundesland
+    streams the tiles into the parquet (ParquetStream). This stays for exports
+    of a frame by hand, with the optional gzipped GeoJSON.
+    """
     os.makedirs(output_folder, exist_ok=True)
     stem = os.path.join(output_folder, f"{pipeline.base_name}_{bundesland_id}_latest")
 
@@ -240,6 +369,7 @@ def process_bundesland(
     retry_rounds: int = 1,
     retry_pause: int = 300,
     access_token: str | None = None,
+    chunk_rows: int = 500_000,
     emit=print,
 ) -> bool:
     """Ein Bundesland verarbeiten. Rueckgabe: True = exportiert, False = uebersprungen.
@@ -248,6 +378,10 @@ def process_bundesland(
     Tiles wird NICHT exportiert. Lieber die alte, vollstaendige Datei behalten
     als sie durch einen Bruchteil ersetzen. Am 26.08.2026 wurde DE-NW mit 998
     von 15.243 Tiles ueberschrieben - 1.391.990 Schilder runter auf 139.026.
+
+    The tiles stream into the parquet while they come in (ParquetStream, at
+    most `chunk_rows` rows in memory); the fail-ratio check decides at the end
+    whether that file replaces the previous one.
     """
     emit(f"▶️ Starte Verarbeitung für {bundesland_id}...")
     token = access_token or load_access_token()
@@ -256,41 +390,45 @@ def process_bundesland(
     if limit_tiles:
         tiles = tiles[:limit_tiles]
 
-    batch = fetch_tiles_with_retry(
-        tiles,
-        token,
-        pipeline.coverage,
-        pipeline.layer,
-        max_workers=max_workers,
-        desc=f"🧩 {bundesland_id}",
-        retry_rounds=retry_rounds,
-        retry_pause=retry_pause,
-        emit=emit,
-    )
-    batch.report(emit)
-    batch.write_failed(bundesland_id, input_folder, emit)
-
-    exported = False
-    if not batch.gdfs:
-        emit(f"⚠️ Keine Daten für {bundesland_id} - vorhandene Datei bleibt unverändert.")
-    elif batch.fail_ratio > max_fail_ratio:
-        emit(
-            f"🛑 {bundesland_id} NICHT exportiert: {batch.fail_ratio:.1%} der Tiles fehlen "
-            f"(Grenze {max_fail_ratio:.1%}). Datei und Metadaten bleiben unverändert, "
-            f"damit kein vollständiger Stand durch einen Teilstand ersetzt wird."
+    parquet = os.path.join(output_folder, f"{pipeline.base_name}_{bundesland_id}_latest.parquet")
+    stream = ParquetStream(parquet, chunk_rows=chunk_rows)
+    try:
+        batch = fetch_tiles_with_retry(
+            tiles,
+            token,
+            pipeline.coverage,
+            pipeline.layer,
+            max_workers=max_workers,
+            desc=f"🧩 {bundesland_id}",
+            retry_rounds=retry_rounds,
+            retry_pause=retry_pause,
+            emit=emit,
+            sink=stream.add,
         )
-    else:
-        # Concat zuerst, dann Liste sofort leeren: die Tile-GDFs muessen weg,
-        # bevor der Export den naechsten Speicher-Peak verursacht. mk-Laeufe
-        # sind an der 6.5g-Grenze gestorben.
-        gdf_all = gpd.GeoDataFrame(pd.concat(batch.gdfs, ignore_index=True), crs=batch.gdfs[0].crs)
-        batch.gdfs.clear()
-        gc.collect()
-        export_geodata(gdf_all, pipeline, output_folder, bundesland_id, emit=emit)
-        del gdf_all
-        exported = True
+        batch.report(emit)
+        batch.write_failed(bundesland_id, input_folder, emit)
 
-    del tiles, batch
+        exported = False
+        if not stream.rows:
+            stream.discard()
+            emit(f"⚠️ Keine Daten für {bundesland_id} - vorhandene Datei bleibt unverändert.")
+        elif batch.fail_ratio > max_fail_ratio:
+            stream.discard()
+            emit(
+                f"🛑 {bundesland_id} NICHT exportiert: {batch.fail_ratio:.1%} der Tiles fehlen "
+                f"(Grenze {max_fail_ratio:.1%}). Datei und Metadaten bleiben unverändert, "
+                f"damit kein vollständiger Stand durch einen Teilstand ersetzt wird."
+            )
+        else:
+            stream.commit()
+            emit(f"✔ Parquet saved to: {parquet} ({stream.rows:,} rows)")
+            update_bundesland_metadata(os.path.join(output_folder, pipeline.metadata_file), bundesland_id, now_iso())
+            exported = True
+    except BaseException:
+        stream.discard()
+        raise
+
+    del tiles, batch, stream
     gc.collect()
     return exported
 

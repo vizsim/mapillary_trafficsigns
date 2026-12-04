@@ -275,6 +275,69 @@ def test_nachlauf_holt_gescheiterte_tiles_nach(monkeypatch):
     assert any("Nachlauf 1/1" in line for line in log)
 
 
+def _feature(i):
+    return {"type": "Feature", "geometry": {"type": "Point", "coordinates": [9.0, 48.0]}, "properties": {"id": i}}
+
+
+def test_with_a_sink_the_tiles_go_there_in_tile_order(monkeypatch):
+    # mapillary_pipeline.ParquetStream: a state is never in memory at once.
+    tiles = _tiles(4)
+    monkeypatch.setattr(mt, "load_tile", lambda tile, *a, **k: ([], None) if tile == tiles[2] else ([_feature(tile.x)], None))
+    got = []
+
+    batch = mt.fetch_tiles(tiles, "t", COVERAGE, LAYER, max_workers=3, sink=got.append)
+
+    assert [int(gdf["tile_x"].iloc[0]) for gdf in got] == [tiles[0].x, tiles[1].x, tiles[3].x]
+    assert batch.gdfs == [] and batch.streamed == 3 and batch.empty == 1
+
+
+def test_the_retry_round_feeds_the_same_sink(monkeypatch):
+    tiles = _tiles(3)
+    seen = []
+
+    def load(tile, *a, **k):
+        seen.append(tile)
+        # the last tile fails the first time only
+        if tile == tiles[2] and seen.count(tile) == 1:
+            return None, mt.TileError("HTTP 503", "")
+        return [_feature(tile.x)], None
+
+    monkeypatch.setattr(mt, "load_tile", load)
+    got = []
+
+    batch = mt.fetch_tiles_with_retry(tiles, "t", COVERAGE, LAYER, max_workers=1, retry_pause=0,
+                                      emit=lambda *a: None, sink=got.append)
+
+    assert [int(gdf["tile_x"].iloc[0]) for gdf in got] == [t.x for t in tiles]
+    assert batch.streamed == 3 and batch.failed == [] and batch.recovered == 1
+
+
+def test_a_failing_sink_stops_the_state_without_fetching_the_rest(monkeypatch):
+    tiles = _tiles(40)
+    fetched = []
+    never = threading.Event()
+
+    def load(tile, *a, **k):
+        # Not timing-based (time.sleep is off here): past the first tile the one
+        # worker blocks for half a second, as a slow real tile would. Meanwhile the
+        # main thread records the first tile, the sink fails and the queued tiles
+        # are cancelled before the worker could start any of them.
+        if tile != tiles[0]:
+            never.wait(timeout=0.5)
+        fetched.append(tile)
+        return [_feature(tile.x)], None
+
+    def sink(gdf):
+        raise ValueError("column not in the first chunk")
+
+    monkeypatch.setattr(mt, "load_tile", load)
+    with pytest.raises(ValueError):
+        mt.fetch_tiles(tiles, "t", COVERAGE, LAYER, max_workers=1, sink=sink)
+    # The first tile and the one in progress; leaving the pool would otherwise
+    # have fetched all 40.
+    assert len(fetched) <= 2
+
+
 def test_nachlauf_ueberspringt_wenn_nichts_offen(monkeypatch):
     calls = []
     monkeypatch.setattr(mt, "fetch_tiles", lambda *a, **k: calls.append(1) or mt.TileBatch(total=1))

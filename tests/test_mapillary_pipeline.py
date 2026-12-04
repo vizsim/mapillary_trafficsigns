@@ -11,6 +11,8 @@ import os
 
 import geopandas as gpd
 import mercantile
+import pandas as pd
+import pyarrow.parquet as pq
 import pytest
 from shapely.geometry import Point
 
@@ -44,9 +46,15 @@ def repo(tmp_path, monkeypatch):
 
 
 def _install_fetch(monkeypatch, batch_by_bl):
-    def fake(tiles, token, coverage, layer, **kwargs):
+    def fake(tiles, token, coverage, layer, sink=None, **kwargs):
         # das Bundesland steckt in desc="🧩 DE-XX"
-        return batch_by_bl[kwargs["desc"].split()[-1]]
+        batch = batch_by_bl[kwargs["desc"].split()[-1]]
+        # As the real fetch does: with a sink, the tiles go there, not into gdfs.
+        if sink is not None:
+            for gdf in batch.gdfs:
+                sink(gdf)
+            batch.streamed, batch.gdfs = len(batch.gdfs), []
+        return batch
 
     monkeypatch.setattr(mp, "fetch_tiles_with_retry", fake)
 
@@ -90,6 +98,111 @@ def test_mk_schreibt_eigene_dateinamen(repo, monkeypatch):
     mp.process_bundesland(mp.PIPELINE_MK, "DE-BW", input_folder=repo["cache"], output_folder=repo["out"])
     assert os.path.exists(os.path.join(repo["out"], "mapillary_map-feature-points_DE-BW_latest.parquet"))
     assert os.path.exists(os.path.join(repo["out"], "ml-mf_metadata.json"))
+
+
+# --- Streaming into the parquet ----------------------------------------------
+
+
+def _tile(ids, x=1, y=1):
+    """One tile's frame, with the columns mapillary_tiles.tile_features_to_gdf builds."""
+    return gpd.GeoDataFrame(
+        {
+            "first_seen_at": "2024-01-01",
+            "id": pd.array(ids, dtype="Int64"),
+            "last_seen_at": "2026-11-01",
+            "value": "regulatory--bicycles-only--g1",
+            "tile_x": x,
+            "tile_y": y,
+        },
+        geometry=[Point(6 + x + i / 100, 50 + y / 100) for i in range(len(ids))],
+        crs="EPSG:4326",
+    )
+
+
+def test_the_stream_writes_what_to_parquet_writes(tmp_path):
+    tiles = [_tile([2**53 + 1, 2**53 + 3], x=1), _tile([5], x=2), _tile([7, 8, 9], x=3, y=4)]
+    reference = tmp_path / "reference.parquet"
+    gpd.GeoDataFrame(pd.concat(tiles, ignore_index=True), crs="EPSG:4326").to_parquet(reference, index=False)
+    path = tmp_path / "stream.parquet"
+
+    stream = mp.ParquetStream(str(path), chunk_rows=2)
+    for tile in tiles:
+        stream.add(tile)
+    stream.commit()
+
+    assert pq.ParquetFile(path).metadata.num_row_groups == 2  # written in two chunks
+    pd.testing.assert_frame_equal(gpd.read_parquet(path), gpd.read_parquet(reference))  # ids exact, Int64
+    ours, theirs = pq.read_schema(path).metadata, pq.read_schema(reference).metadata
+    # The bounding box covers all chunks, not just the first.
+    assert json.loads(ours[b"geo"]) == json.loads(theirs[b"geo"])
+    assert ours[b"pandas"] == theirs[b"pandas"]
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["reference.parquet", "stream.parquet"]
+
+
+def test_a_discarded_stream_keeps_the_previous_file(tmp_path):
+    path = tmp_path / "x.parquet"
+    _tile([1]).to_parquet(path, index=False)
+    before = path.read_bytes()
+
+    stream = mp.ParquetStream(str(path), chunk_rows=1)
+    stream.add(_tile([2, 3]))
+    assert (tmp_path / "x.parquet.parts.tmp").exists()  # the chunk is on disk already
+    stream.discard()
+
+    assert path.read_bytes() == before
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["x.parquet"]
+
+
+def test_a_chunk_without_a_column_gets_nulls_a_new_column_fails(tmp_path):
+    stream = mp.ParquetStream(str(tmp_path / "x.parquet"), chunk_rows=1)
+    stream.add(_tile([1]))
+    stream.add(_tile([2]).drop(columns="value"))
+    stream.commit()
+    assert gpd.read_parquet(tmp_path / "x.parquet")["value"].isna().tolist() == [False, True]
+
+    stream = mp.ParquetStream(str(tmp_path / "y.parquet"), chunk_rows=1)
+    stream.add(_tile([1]))
+    with pytest.raises(ValueError, match="not in the first chunk"):
+        stream.add(_tile([2]).assign(extra=1))
+    stream.discard()
+    assert not [p.name for p in tmp_path.iterdir() if p.name.startswith("y.parquet")]
+
+
+def test_reissleine_after_chunks_went_into_the_file(repo, monkeypatch):
+    # The fail ratio is known only at the end, when chunks are in <file>.tmp
+    # already: the previous file and its metadata must still stay.
+    os.makedirs(repo["out"])
+    parquet = os.path.join(repo["out"], "mapillary_traffic-signs_DE-BW_latest.parquet")
+    _gdf(4).to_parquet(parquet, index=False)
+    before = open(parquet, "rb").read()
+    _install_fetch(monkeypatch, {"DE-BW": _batch(total=100, gdfs=[_gdf(), _gdf(2, 10)], failed_count=60)})
+
+    exported = mp.process_bundesland(
+        mp.PIPELINE_TS, "DE-BW", input_folder=repo["cache"], output_folder=repo["out"], chunk_rows=1, emit=lambda m: None
+    )
+
+    assert exported is False
+    assert open(parquet, "rb").read() == before
+    assert os.listdir(repo["out"]) == ["mapillary_traffic-signs_DE-BW_latest.parquet"]
+
+
+def test_a_run_dying_mid_state_keeps_the_previous_file(repo, monkeypatch):
+    os.makedirs(repo["out"])
+    parquet = os.path.join(repo["out"], "mapillary_traffic-signs_DE-BW_latest.parquet")
+    _gdf(4).to_parquet(parquet, index=False)
+    before = open(parquet, "rb").read()
+
+    def dies(tiles, token, coverage, layer, sink=None, **kwargs):
+        sink(_gdf())
+        sink(_gdf(2, 10))
+        raise MemoryError
+
+    monkeypatch.setattr(mp, "fetch_tiles_with_retry", dies)
+    with pytest.raises(MemoryError):
+        mp.process_bundesland(mp.PIPELINE_TS, "DE-BW", input_folder=repo["cache"], output_folder=repo["out"], chunk_rows=1)
+
+    assert open(parquet, "rb").read() == before
+    assert os.listdir(repo["out"]) == ["mapillary_traffic-signs_DE-BW_latest.parquet"]
 
 
 # --- Metadaten --------------------------------------------------------------

@@ -236,6 +236,8 @@ class TileBatch:
 
     total: int
     gdfs: list = field(default_factory=list)
+    # Tiles with data handed to a sink instead of kept in gdfs (see fetch_tiles).
+    streamed: int = 0
     failed: list = field(default_factory=list)  # [(tile, TileError)]
     errors: dict = field(default_factory=dict)  # Fehlerart -> Anzahl
     samples: dict = field(default_factory=dict)  # Fehlerart -> Beispiel-Body
@@ -251,7 +253,7 @@ class TileBatch:
     def report(self, emit=print) -> None:
         """Ein Bericht statt 130.000 Einzelzeilen."""
         line = (
-            f"   {self.total:,} Tiles | {len(self.gdfs):,} mit Daten | "
+            f"   {self.total:,} Tiles | {self.streamed + len(self.gdfs):,} mit Daten | "
             f"{self.empty:,} leer | {len(self.failed):,} fehlgeschlagen "
             f"({self.fail_ratio:.1%})"
         )
@@ -287,7 +289,7 @@ class TileBatch:
 
 
 def fetch_tiles(
-    tiles, token, coverage, layer, max_workers=3, desc="", emit=print, abort_after=30
+    tiles, token, coverage, layer, max_workers=3, desc="", emit=print, abort_after=30, sink=None
 ) -> TileBatch:
     """Alle Tiles eines Bundeslandes holen und zu GeoDataFrames verarbeiten.
 
@@ -297,6 +299,11 @@ def fetch_tiles(
     mit Backoff pro Tile wuerden den Lauf dann um Groessenordnungen verlaengern.
     Lieber nach Minuten aufgeben, die Reissleine greifen lassen und im Nachlauf
     pruefen, ob der Zustand vorbei ist.
+
+    sink: if given, each tile's GeoDataFrame goes to sink(gdf) as soon as it is
+    recorded, in the order of the tiles, instead of into batch.gdfs - so a state
+    never has to be in memory at once (mapillary_pipeline.ParquetStream). It is
+    called from this thread only.
     """
     batch = TileBatch(total=len(tiles))
 
@@ -328,6 +335,9 @@ def fetch_tiles(
             return True
         if gdf_tile is None:
             batch.empty += 1
+        elif sink is not None:
+            sink(gdf_tile)
+            batch.streamed += 1
         else:
             batch.gdfs.append(gdf_tile)
         return False
@@ -340,21 +350,28 @@ def fetch_tiles(
         # liefert bereits fertige Futures in beliebiger Reihenfolge, und "Fehler
         # in Folge" waere dann vom Zufall abhaengig. Der Pool arbeitet trotzdem
         # parallel weiter, nur die Buchhaltung ist geordnet.
-        for future in tqdm(futures, total=len(futures), desc=desc):
-            recorded.add(future)
-            consecutive = consecutive + 1 if record(future, futures[future]) else 0
-            if abort_after and consecutive >= abort_after:
-                pending = [f for f in futures if f not in recorded and f.cancel()]
-                top_kind = max(batch.errors.items(), key=lambda kv: kv[1])[0]
-                batch.aborted = (
-                    f"{consecutive} Fehler in Folge ({top_kind}) - "
-                    f"{len(pending):,} Tiles nicht mehr versucht"
-                )
-                emit(f"   🛑 {desc}: {batch.aborted}")
-                for f in pending:
-                    recorded.add(f)
-                    batch.failed.append((futures[f], TileError("nicht versucht", batch.aborted)))
-                break
+        try:
+            for future in tqdm(futures, total=len(futures), desc=desc):
+                recorded.add(future)
+                consecutive = consecutive + 1 if record(future, futures[future]) else 0
+                if abort_after and consecutive >= abort_after:
+                    pending = [f for f in futures if f not in recorded and f.cancel()]
+                    top_kind = max(batch.errors.items(), key=lambda kv: kv[1])[0]
+                    batch.aborted = (
+                        f"{consecutive} Fehler in Folge ({top_kind}) - "
+                        f"{len(pending):,} Tiles nicht mehr versucht"
+                    )
+                    emit(f"   🛑 {desc}: {batch.aborted}")
+                    for f in pending:
+                        recorded.add(f)
+                        batch.failed.append((futures[f], TileError("nicht versucht", batch.aborted)))
+                    break
+        except BaseException:
+            # A failing sink (or Ctrl-C) ends the state. Without this, leaving the
+            # with block would wait until every queued tile had been fetched.
+            for f in futures:
+                f.cancel()
+            raise
 
     # Beim Abbruch liefen bis zu max_workers Tiles noch - die sind jetzt fertig
     # und gehoeren mit verbucht, sonst gehen die Zahlen nicht auf.
@@ -414,6 +431,7 @@ def fetch_tiles_with_retry(
     retry_rounds=1,
     retry_pause=300,
     emit=print,
+    sink=None,
 ) -> TileBatch:
     """Wie fetch_tiles, holt endgueltig gescheiterte Tiles aber nach einer Pause erneut.
 
@@ -421,8 +439,10 @@ def fetch_tiles_with_retry(
     Rate-Limits und VPN-Haenger dauern eher Minuten. Ohne diese Runde wuerde
     ein Bundesland mit 3 % offenen Tiles komplett verworfen (Reissleine) und
     eine Woche spaeter von vorn geholt, obwohl 97 % laengst da waren.
+
+    With a sink, the tiles of the retry rounds go to it too, after the others.
     """
-    batch = fetch_tiles(tiles, token, coverage, layer, max_workers, desc, emit=emit)
+    batch = fetch_tiles(tiles, token, coverage, layer, max_workers, desc, emit=emit, sink=sink)
 
     for round_no in range(1, retry_rounds + 1):
         retry_tiles = [tile for tile, _ in batch.failed if tile is not None]
@@ -439,9 +459,10 @@ def fetch_tiles_with_retry(
         time.sleep(retry_pause)
 
         again = fetch_tiles(
-            retry_tiles, token, coverage, layer, max_workers, f"{desc} retry-{round_no}", emit=emit
+            retry_tiles, token, coverage, layer, max_workers, f"{desc} retry-{round_no}", emit=emit, sink=sink
         )
         batch.gdfs.extend(again.gdfs)
+        batch.streamed += again.streamed
         batch.empty += again.empty
         batch.recovered += len(retry_tiles) - len(again.failed)
         # Fehler ohne Tile-Referenz (unerwartete Exceptions) sind nicht
