@@ -30,8 +30,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # Python environment, installed from uv.lock - the same lock file as for local
 # work and CI. It lives in /opt/venv, not /app/.venv: docker-compose.yml
 # bind-mounts the whole repo over /app at runtime, which would hide anything the
-# image put there. PATH puts its python3 and jupyter first, so the runner and
-# nbconvert use it without further changes.
+# image put there. PATH puts its python3 first, so the runner uses it without
+# further changes. Without the dev group: no Jupyter, the weekly run executes no
+# notebook since December 2026.
 COPY --from=ghcr.io/astral-sh/uv:0.12.21 /uv /uvx /bin/
 ENV UV_PROJECT_ENVIRONMENT=/opt/venv \
     UV_LINK_MODE=copy \

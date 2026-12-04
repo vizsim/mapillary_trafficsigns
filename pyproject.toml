@@ -4,16 +4,12 @@ version = "0.1.0"
 description = "Mapillary traffic sign and road marking detections for Germany, and the campaigns built on them"
 requires-python = ">=3.12,<3.13"
 # Direct dependencies only - everything else is pinned in uv.lock. This one
-# environment serves the weekly worker (docker/Dockerfile.worker), the campaign
-# notebooks and the tests.
+# environment serves the weekly worker (docker/Dockerfile.worker installs it
+# without the dev group), the campaign notebooks and the tests.
 dependencies = [
     "geopandas==1.1.1",
-    "ipykernel==6.30.0",
-    "jupyter-client==8.6.3",
-    "jupyter-core==5.8.1",
     "matplotlib==3.10.5",
     "mercantile==1.2.1",
-    "nbconvert==7.16.4",
     "numpy==2.3.2",
     "osm2geojson==0.3.1",
     "pandas==2.3.1",
@@ -28,7 +24,13 @@ dependencies = [
 ]
 
 [dependency-groups]
+# Jupyter only for the campaign notebooks, run by hand. The weekly worker runs no
+# notebook since December 2026, so its image goes without.
 dev = [
+    "ipykernel==6.30.0",
+    "jupyter-client==8.6.3",
+    "jupyter-core==5.8.1",
+    "nbconvert==7.16.4",
     "nbstripout==0.9.1",
     "pytest==9.1.1",
 ]

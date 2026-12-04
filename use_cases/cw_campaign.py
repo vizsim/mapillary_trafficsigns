@@ -71,9 +71,9 @@ MARKIERUNGEN = {
     "marking--discrete--symbol--bicycle": "Lane marking - symbol (bicycle)",
 }
 
-# Mapillary-Klasse -> (VZ-Code, Beschreibung). Eine Quelle fuer beide Straenge:
-# maproulette_tasks baut daraus Aufgaben, radinfra_1_export den Datensatz
-# fuer radinfra.de.
+# Mapillary class -> (sign code, description). One source for both strands:
+# maproulette_tasks builds tasks from it, radinfra_export the data set for
+# radinfra.de.
 # https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237 usw.
 ZEICHEN = {
     "regulatory--bicycles-only--g1": ("DE:237", "Radweg"),

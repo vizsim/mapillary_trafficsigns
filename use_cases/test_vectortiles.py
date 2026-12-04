@@ -100,12 +100,12 @@ def test_no_limit_can_stop_a_dense_tile():
     assert "--no-tile-size-limit" in options and "--no-feature-limit" in options
 
 
-@pytest.mark.parametrize("campaign", ["cycleway_complete_campaign", "cycleway_complete_marking_campaign"])
-def test_the_radinfra_notebooks_tile_through_this_module(campaign):
-    # Until November 2026 both notebooks carried a copy of the function, and fixes
-    # had to go into each (todo #8). A copy coming back would call tippecanoe itself.
-    notebook = json.loads((Path(__file__).parent / campaign / "radinfra_2_pmtiles.ipynb").read_text())
-    code = "\n".join("".join(c["source"]) for c in notebook["cells"] if c["cell_type"] == "code")
+def test_only_this_module_runs_tippecanoe():
+    # Until November 2026 both radinfra_2_pmtiles notebooks carried a copy of the
+    # function, and fixes had to go into each (todo #8). Now the export calls this
+    # module; a copy coming back elsewhere would start tippecanoe itself.
+    here = Path(__file__).parent
+    others = [p for p in here.glob("*.py") if p.name not in ("vectortiles.py", "test_vectortiles.py")]
 
-    assert "vectortiles.geojson_gz_to_pmtiles(" in code
-    assert "tippecanoe" not in code and "subprocess" not in code
+    assert [p.name for p in others if '"tippecanoe"' in p.read_text(encoding="utf-8")] == []
+    assert "vectortiles.geojson_gz_to_pmtiles(" in (here / "radinfra_export.py").read_text(encoding="utf-8")

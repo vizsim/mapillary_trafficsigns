@@ -245,12 +245,11 @@ fi
 # ---------------------------
 # 📝 Lauf-Protokoll
 # ---------------------------
-# Kein Auto-Commit mehr (seit 2026-09-02). Die Daten landen auf B2 /
-# data.vizsim.de, die Lauf-Mitschrift liegt in logs/<pipeline>_run_latest.log,
-# die ausgeführten Notebook-Kopien in logs/executed/. Nichts davon ist getrackt,
-# der Working Tree bleibt sauber und `git pull` auf dem Server geht ohne Reset.
-# Vorher wuchsen die Notebooks mit Outputs (bis 17,5 MB) und pmtiles/gz
-# (~34 MB/Woche) in die History - siehe git-history-rewrite 2026-07.
+# No auto-commit since 2026-09-02. The data goes to B2 / data.vizsim.de, the
+# run transcript to logs/<pipeline>_run_latest.log, everything else into the
+# cron log. None of it is tracked, so the working tree stays clean and the
+# deploy fast-forwards without a reset. Before, notebooks with outputs (up to
+# 17.5 MB) and pmtiles/gz (~34 MB a week) grew into the history.
 echo
 echo "📝 Lauf-Bilanz ($SERVICE):"
 if [[ -e "$RUN_LOG" ]]; then

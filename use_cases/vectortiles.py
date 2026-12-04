@@ -1,8 +1,8 @@
 """Vector tiles for radinfra.de: a gzipped GeoJSON in, a PMTiles archive out.
 
-Both radinfra_2_pmtiles notebooks (traffic signs and markings) call
-geojson_gz_to_pmtiles. Until November 2026 each carried its own copy of this
-function, and every fix had to go into both (docs/todo.md #8).
+radinfra_export.py calls geojson_gz_to_pmtiles for the traffic signs and the
+markings. Until November 2026 both radinfra_2_pmtiles notebooks carried a copy
+of this function, and every fix had to go into both (docs/todo.md #8).
 
 tippecanoe is compiled into the worker image (docker/Dockerfile.worker). The tests
 replace it; scripts/smoke_test_worker_image.sh runs the real one in the image.

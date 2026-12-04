@@ -361,7 +361,7 @@ def test_sync_features_spiegelt_auch_das_manifest(tmp_path, monkeypatch):
 
     Am 20.09.2026 lagen lokal Parquets vom 17.09. neben einer
     ml-mf_metadata.json vom 01.07. - sync_features holte die Dateien, schrieb
-    das Manifest aber nicht mit. radinfra_1_export zieht aus dieser Datei das
+    das Manifest aber nicht mit. radinfra_export zieht aus dieser Datei das
     Datum fuer die veroeffentlichte README.
     """
     manifest = {"bundeslaender": {}, "processed_date": "2026-09-17T06:28:45+00:00"}

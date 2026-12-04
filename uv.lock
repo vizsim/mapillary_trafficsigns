@@ -460,12 +460,8 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "geopandas" },
-    { name = "ipykernel" },
-    { name = "jupyter-client" },
-    { name = "jupyter-core" },
     { name = "matplotlib" },
     { name = "mercantile" },
-    { name = "nbconvert" },
     { name = "numpy" },
     { name = "osm2geojson" },
     { name = "pandas" },
@@ -481,6 +477,10 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "ipykernel" },
+    { name = "jupyter-client" },
+    { name = "jupyter-core" },
+    { name = "nbconvert" },
     { name = "nbstripout" },
     { name = "pytest" },
 ]
@@ -488,12 +488,8 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "geopandas", specifier = "==1.1.1" },
-    { name = "ipykernel", specifier = "==6.30.0" },
-    { name = "jupyter-client", specifier = "==8.6.3" },
-    { name = "jupyter-core", specifier = "==5.8.1" },
     { name = "matplotlib", specifier = "==3.10.5" },
     { name = "mercantile", specifier = "==1.2.1" },
-    { name = "nbconvert", specifier = "==7.16.4" },
     { name = "numpy", specifier = "==2.3.2" },
     { name = "osm2geojson", specifier = "==0.3.1" },
     { name = "pandas", specifier = "==2.3.1" },
@@ -509,6 +505,10 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "ipykernel", specifier = "==6.30.0" },
+    { name = "jupyter-client", specifier = "==8.6.3" },
+    { name = "jupyter-core", specifier = "==5.8.1" },
+    { name = "nbconvert", specifier = "==7.16.4" },
     { name = "nbstripout", specifier = "==0.9.1" },
     { name = "pytest", specifier = "==9.1.1" },
 ]

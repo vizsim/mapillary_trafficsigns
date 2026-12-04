@@ -142,7 +142,7 @@ def test_build_maproulette_geojson_bei_unendlichem_abstand():
 
 
 def test_radweg_zeichen_leitet_sich_aus_der_tabelle_ab():
-    """Eine Quelle fuer maproulette_tasks und radinfra_1_export - die Nummern
+    """Eine Quelle fuer maproulette_tasks und radinfra_export - die Nummern
     duerfen nicht auseinanderlaufen."""
     assert cw.RADWEG_ZEICHEN == {
         "regulatory--bicycles-only--g1": 237,

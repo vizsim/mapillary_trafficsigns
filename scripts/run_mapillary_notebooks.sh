@@ -1,29 +1,18 @@
 #!/usr/bin/env bash
-# Führt EINE Pipeline im Worker-Container aus: erst die Tiles holen
-# (python3 -m mapillary_pipeline), dann die Notebooks der Kampagne.
+# Runs ONE pipeline in the worker container: first fetch the tiles
+# (python3 -m mapillary_pipeline), then the export for radinfra.de
+# (use_cases/radinfra_export.py).
 #
 #   run_mapillary_notebooks.sh ts   -> Traffic Signs
-#   run_mapillary_notebooks.sh mk   -> Map Feature Points (Markierungen)
+#   run_mapillary_notebooks.sh mk   -> Map Feature Points (markings)
 #
-# Ersetzt run_mapillary-ts_notebooks.sh und run_mapillary-mk_notebooks.sh, die
-# bis auf drei Notebook-Pfade byteidentisch waren - und deren Argument ("ts"/
-# "mk" aus docker-compose.yml) keines der beiden je gelesen hat.
+# The name is older than the content: until December 2026 the second step was
+# four notebooks under nbconvert (radinfra_1_export, radinfra_2_pmtiles).
 set -euo pipefail
 
 PIPELINE="${1:-}"
 case "$PIPELINE" in
-  ts)
-    NOTEBOOKS=(
-      "use_cases/cycleway_complete_campaign/radinfra_1_export.ipynb"
-      "use_cases/cycleway_complete_campaign/radinfra_2_pmtiles.ipynb"
-    )
-    ;;
-  mk)
-    NOTEBOOKS=(
-      "use_cases/cycleway_complete_marking_campaign/radinfra_1_export.ipynb"
-      "use_cases/cycleway_complete_marking_campaign/radinfra_2_pmtiles.ipynb"
-    )
-    ;;
+  ts|mk) ;;
   *)
     echo "❌ Pipeline angeben: ts | mk (bekommen: '$PIPELINE')"
     exit 2
@@ -92,14 +81,7 @@ memory_detail() {
 LOGGER_PID=$!
 trap 'kill $LOGGER_PID 2>/dev/null || true' EXIT
 
-# Ausgeführte Kopien landen unter logs/executed/ (gitignored) statt in-place:
-# die getrackten Notebooks bleiben unverändert, der Working Tree sauber. Der
-# Kernel läuft trotzdem im Verzeichnis des Quell-Notebooks, relative Pfade
-# (../../output, ts_output/) funktionieren wie bisher.
-EXECUTED_DIR="logs/executed"
-mkdir -p "$EXECUTED_DIR"
-
-echo "🚦 Pipeline $PIPELINE: Tiles holen, dann ${#NOTEBOOKS[@]} Notebooks (ausgeführte Kopien: $EXECUTED_DIR/)"
+echo "🚦 Pipeline $PIPELINE: Tiles holen, dann Export für radinfra.de"
 echo
 
 # Schritt 1 ist kein Notebook mehr (bis Oktober 2026: 2_/2b_get_…ipynb, zwei
@@ -113,14 +95,11 @@ echo
 maybe_sleep "$SLEEP_BETWEEN_STEPS"
 maybe_drop_caches
 
-for nb in "${NOTEBOOKS[@]}"; do
-  echo "▶️  $nb"
-  jupyter nbconvert --to notebook --execute "$nb" \
-    --output-dir "$EXECUTED_DIR" --output "${PIPELINE}_$(basename "$nb")"
-  echo "✅ $nb"
-  echo
-  maybe_sleep "$SLEEP_BETWEEN_STEPS"
-  maybe_drop_caches
-done
+# Step 2, the export: GeoJSON, chart, README, history and vector tiles. Its
+# output is live in the cron log too; set -e stops here if it fails.
+echo "▶️  radinfra_export $PIPELINE"
+python3 use_cases/radinfra_export.py "$PIPELINE"
+echo "✅ radinfra_export $PIPELINE"
+echo
 
 echo "done."

@@ -1,12 +1,12 @@
 # Cycleway campaign — road markings
 
-**Last updated:** 2026-10-18
+**Last updated:** 2026-11-27
 
 The twin of [`../cycleway_complete_campaign/`](../cycleway_complete_campaign/): same two
-pipelines, same notebook names, same shared module. The difference is what the
+pipelines, same notebook name, same shared modules. The difference is what the
 detections are: **bicycle symbols painted on the road**, not traffic signs.
 
-| | `maproulette_*` | `radinfra_*` |
+| | `maproulette_tasks.ipynb` | `../radinfra_export.py` |
 | --- | --- | --- |
 | **Produces** | tasks for MapRoulette challenge 53882 | GeoJSON and vector tiles for radinfra.de |
 | **Triggered by** | a human, when a new round is due | cron on the server, **Thursdays 01:00 UTC** |
@@ -37,21 +37,22 @@ maproulette_tasks.ipynb
 
 ---
 
-## `radinfra_*` — data for radinfra.de
+## `radinfra_export.py` — data for radinfra.de
 
 Publishes every detected bicycle symbol. **Runs unattended in production.**
 
 ```text
 scripts/run_worker_with_vpn_mk.sh
   └─ scripts/run_mapillary_notebooks.sh mk
-       1. python3 -m mapillary_pipeline mk         (fetches the tiles)
-       2. radinfra_1_export.ipynb   →  mk_output/*.geojson.gz, README.md, markings_by_month.svg
-       3. radinfra_2_pmtiles.ipynb  →  mk_output/*.pmtiles   (tippecanoe, via ../vectortiles.py)
+       1. python3 -m mapillary_pipeline mk          (fetches the tiles)
+       2. python3 use_cases/radinfra_export.py mk   →  mk_output/: *.geojson.gz, *.pmtiles,
+                                                        README.md, markings_by_month.svg,
+                                                        markings_history.json
   └─ scripts/upload_outputs_to_b2.sh   →  data.vizsim.de
 ```
 
-If a step fails, nothing is uploaded and data.vizsim.de keeps last week's state. Logs are
-in `logs/cron-mk.log` and `logs/executed/mk_*.ipynb`.
+If a step fails, nothing is uploaded and data.vizsim.de keeps last week's state. Both
+steps log live into `logs/cron-mk.log`.
 
 > **Watch the memory.** The mk worker is capped at 6.5 GB and a run peaked at 5.3 GB
 > locally: the map-feature parquets carry every feature class, not just bicycle symbols.
