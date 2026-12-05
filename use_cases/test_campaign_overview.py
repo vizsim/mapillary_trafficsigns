@@ -14,6 +14,7 @@ CHALLENGE = {
         "alreadyFixed": 124,
         "tooHard": 116,
         "skipped": 1153,
+        "disabled": 0,
     },
 }
 
@@ -32,8 +33,19 @@ def test_table_row_counts_add_up_and_done_leaves_out_open_ones():
     ]
     # Fixed, not an issue and already fixed are done: 1,405 of 4,100.
     assert cells[6] == "34%"
-    assert cells[7:] == ["1,426", "1,059", "222", "124", "116", "1,153"]
+    assert cells[7:] == ["1,426", "1,059", "222", "124", "116", "1,153", "0"]
     assert len(cells) == len(overview.render([], "x").splitlines()[2].strip("|").split("|"))
+
+
+def test_table_row_leaves_tasks_closed_by_an_upload_out_of_done():
+    # 53882 after the upload of 05.12.2026: 157 open tasks closed, 510 of the other 923 done.
+    metrics = {
+        "total": 1080, "available": 413, "fixed": 392, "falsePositive": 84,
+        "alreadyFixed": 34, "tooHard": 0, "skipped": 0, "disabled": 157,
+    }
+    row = overview.table_row("x", "X", {**CHALLENGE, "completionMetrics": metrics}, "", "")
+    assert "| 55% |" in row
+    assert row.endswith("| 157 |")
 
 
 def test_table_row_marks_an_archived_challenge():

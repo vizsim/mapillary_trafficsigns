@@ -3,8 +3,14 @@
 Each `*_campaign` folder feeds one MapRoulette challenge. Its README says what the
 campaign looks for and how its tasks are chosen; its `maproulette_tasks.ipynb` writes the
 tasks to the `maproulette_tasks_*.geojson` next to it. A round goes: run the notebook,
-commit and push the task file, then "Rebuild tasks" in MapRoulette — with or without
-"remove unmatched", as the campaign's README says.
+commit the task file, then upload it in MapRoulette under "Update tasks".
+
+Since December 2026 MapRoulette no longer fetches tasks from a URL, and the upload has
+one fixed behaviour: a task whose id is in the file is updated and keeps its status, a new
+id becomes a new task, and every open task (Created, Skipped, Too_Hard) whose id is
+missing gets closed with status 9, "Disabled". A campaign that wants some open tasks left
+alone puts them back into the file, as the access-restrictions campaign does with its
+skipped ones.
 
 ## Status
 
@@ -24,15 +30,18 @@ As of 2026-12-05. The counts change every day; the challenge link shows them liv
 
 - **Last round**: the day of the last commit of the task file.
 - **OSM**: the Geofabrik extract the notebook reads (`set_date`).
-- **Rebuilt**: the day MapRoulette last pulled the task file (`lastTaskRefresh`). If it
-  is older than *Last round*, the new tasks are not in the challenge yet.
-- **Tasks** is every task the challenge holds, from all rounds: a rebuild keeps the
-  closed tasks and adds the new ones. Open, Fixed, Not an issue, Already fixed, Too hard
-  and Skipped add up to it.
-- **Done**: Fixed, Not an issue and Already fixed, as a share of all tasks.
+- **Rebuilt**: the day of the last upload (`lastTaskRefresh`). If it is older than
+  *Last round*, the new tasks are not in the challenge yet.
+- **Tasks** is every task the challenge holds, from all rounds: an upload keeps the
+  closed tasks and adds the new ones. Open, Fixed, Not an issue, Already fixed, Too hard,
+  Skipped and Closed by upload add up to it.
+- **Closed by upload**: open tasks an upload closed because their id was missing from
+  the file (status 9).
+- **Done**: Fixed, Not an issue and Already fixed, as a share of all tasks not closed by
+  an upload.
 
 The table is written by [`campaign_overview.py`](campaign_overview.py), from public data
-only (the MapRoulette API needs no key for it). Run it after a round's rebuild and commit
+only (the MapRoulette API needs no key for it). Run it after a round's upload and commit
 the README with the round:
 
 ```bash

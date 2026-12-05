@@ -1,6 +1,6 @@
 # TODO
 
-**Stand:** 2026-11-20
+**Stand:** 2026-12-05
 
 Ersetzt `plan_notebooks_zu_python.md`, `docker-improvements.md` und
 `worker_mix_fehleranalyse_und_todos.md`. Was dort noch offen war, steht hier;
@@ -53,6 +53,7 @@ später = bewusst zurückgestellt, bis die übrigen Kampagnen umgestellt werden 
 | 30 | Server-Platte: Docker räumt nie auf | 30 min | hoch | ✅ 27.11. |
 | 31 | B2-Upload bei Störung einmal wiederholen | 30 min | mittel | ✅ 27.11. |
 | 32 | Notebooks abschaffen | 1½ Tage | mittel | P2, Schritt 1 ✅ 27.11. |
+| 33 | Kampagnen auf den neuen MapRoulette-Upload umstellen | 1–2 h | hoch | P1, 54768 ✅ 05.12. |
 
 ---
 
@@ -77,6 +78,38 @@ die History muss dafür nicht neu geschrieben werden.
 - ✅ 17.10.: `config.py` gelöscht. Sie wurde in diesem Repo nie importiert,
   stammte aus dem coverage-Repo und hielt den alten Token im Klartext.
 - **Offen:** den alten Token im Mapillary-Dashboard löschen.
+
+### 33. Kampagnen auf den neuen MapRoulette-Upload umstellen
+
+**Aufwand:** 1–2 h · **Nutzen:** hoch · **Prio:** P1 — vor der nächsten Runde jeder Kampagne
+
+Seit Anfang Dezember 2026 holt MapRoulette keine Aufgaben mehr von einer URL
+(`remoteGeoJson`); „Update tasks“ nimmt nur noch eine hochgeladene Datei. Das Verhalten
+ist fest (maproulette-backend #1310, gemergt 19.11.): bekannte id → Aufgabe aktualisiert,
+Status bleibt; neue id → neue Aufgabe; **jede offene Aufgabe (Created, Skipped, Too_Hard),
+deren id fehlt, wird geschlossen** — Status 9, in `challenge/view` `Disabled`. Laut Code
+(`api-v3/src/db/uploads.rs` im PR) wird nur eine Aufgabe mit Status 4 (Deleted) oder 9
+wieder geöffnet (→ 0, Created), wenn ihre id wieder in einer Datei steht; Skipped, Too_Hard
+und alle erledigten behalten ihren Status. Am 05.12. mit 52916 und 53882 so beobachtet: 2 bzw. 157 offene
+Aufgaben geschlossen, Too_Hard eingeschlossen. Dazu verlangt `challenge/view` eine bbox
+(✅ `368bc74`).
+
+- ✅ 05.12.: 54768 nimmt Skipped und Too_Hard unverändert in die Datei
+  (`campaign.carry_over_tasks`), damit sie nicht geschlossen werden.
+- ✅ 05.12.: Die Status-Tabelle in `use_cases/README.md` zählt Status 9 als eigene Spalte.
+- **Offen:** `Disabled` in `load_challenge_tasks` und `drop_known_task_names` richtig
+  behandeln. Heute blockiert eine vom Upload geschlossene Aufgabe ihre Stelle (30 m), und
+  ihr Name gilt als erledigt: Die Stelle käme nie wieder, auch wenn das Zeichen wieder
+  gesehen wird und OSM weiter nichts hat. Vorschlag: `Disabled` blockiert nicht, der Name
+  darf zurück in die Datei (MapRoulette öffnet die Aufgabe dann wieder). Betrifft ab der
+  nächsten Runde 52916 (2), 53882 (157) und 54768 (156 nach dem Upload).
+- **Offen:** Texte der übrigen Kampagnen (pc, pc-marking, t30, ms; in den cw-Notebooks der
+  Kommentar „the rebuild refreshes them“), die noch „Rebuild tasks“, „remove unmatched“
+  oder `remoteGeoJson` beschreiben. Bei t30 erledigt der Upload jetzt von selbst, was
+  „mit remove unmatched“ hieß.
+- **Offen:** `upload_tasks` nutzt `addFileTasks` (API v2, hängt nur an). Der neue Weg ist
+  `PUT /api/v3/challenges/{id}/tasks` (NDJSON, schließt Fehlende); der Zugang für Skripte
+  fehlt weiter (#1288).
 
 ---
 

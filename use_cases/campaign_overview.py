@@ -4,7 +4,7 @@ Rewrites the table between the markers in use_cases/README.md:
 
     uv run python use_cases/campaign_overview.py
 
-Run it after the rebuild of a campaign round and commit the README with the round.
+Run it after the upload of a campaign round and commit the README with the round.
 It reads only public data: each challenge from the MapRoulette API (no key needed),
 the date of the last commit of each task file from git, and the OSM extract date
 (`set_date`) from the notebook as it was in that commit.
@@ -41,7 +41,8 @@ CAMPAIGNS = {
 }
 
 # completionMetrics of the challenge -> column. Together they add up to all tasks;
-# the remaining keys (deleted, disabled, answered, validated) are 0 in these challenges.
+# the remaining keys (deleted, answered, validated) are 0 in these challenges.
+# "disabled" is status 9: open tasks an upload closed because their id was missing.
 COUNTS = {
     "available": "Open",
     "fixed": "Fixed",
@@ -49,6 +50,7 @@ COUNTS = {
     "alreadyFixed": "Already fixed",
     "tooHard": "Too hard",
     "skipped": "Skipped",
+    "disabled": "Closed by upload",
 }
 DONE = ("fixed", "falsePositive", "alreadyFixed")
 
@@ -103,6 +105,8 @@ def table_row(folder, label, challenge, round_date, osm):
     metrics = challenge["completionMetrics"]
     total = metrics["total"]
     done = sum(metrics[key] for key in DONE)
+    # Tasks an upload closed were never worked on; they would only water the share down.
+    worked_on = total - metrics.get("disabled", 0)
     link = f"[{challenge['id']}]({CHALLENGE_PAGE.format(challenge['id'])})"
     if challenge["isArchived"]:
         link += " (archived)"
@@ -114,8 +118,8 @@ def table_row(folder, label, challenge, round_date, osm):
         (challenge.get("lastTaskRefresh") or "")[:10],
         f"{total:,}",
         # Rounded down: 1,051 of 1,053 is not done yet.
-        f"{100 * done // total}%" if total else "",
-        *(f"{metrics[key]:,}" for key in COUNTS),
+        f"{100 * done // worked_on}%" if worked_on else "",
+        *(f"{metrics.get(key, 0):,}" for key in COUNTS),
     ]
     return "| " + " | ".join(cells) + " |"
 
