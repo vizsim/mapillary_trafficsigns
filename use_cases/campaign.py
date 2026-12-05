@@ -652,6 +652,73 @@ TASK_STATUS = (
 OFFENE_STATUS = ("Created", "Skipped")
 
 
+def blocking_statuses(offene_status=OFFENE_STATUS):
+    """The task states that keep new tasks out of their radius: all but Fixed and the open ones.
+
+    Fixed is left out - someone mapped something there, so a sign nearby may well be a new
+    case. Disabled (closed by an upload) blocks unless the campaign counts it among
+    `offene_status`; then a task closed only because it was stale may come back. Tasks
+    closed on purpose are kept out by record_closed_tasks and drop_closed_on_purpose.
+    """
+    return [status for status in TASK_STATUS if status not in ("Fixed", *offene_status)]
+
+
+def record_closed_tasks(path, challenge_id, api_key, statuses, today=None, verbose=True):
+    """Put the tasks now in `statuses` on the list of tasks closed on purpose; return the list.
+
+    A campaign that wants, say, its skipped tasks gone for good leaves them out of the
+    upload, which closes them (Disabled). Disabled alone cannot tell them from tasks
+    closed because their detection went stale, so they are written to `path` first,
+    with name and position. Whatever is on the list stays out for good - see
+    drop_closed_on_purpose. Run it right before the upload: a task skipped in between
+    is closed without being listed.
+    """
+    path = Path(path)
+    listed = read_geojson(path) or {"type": "FeatureCollection", "features": []}
+    known = {str(f["id"]) for f in listed["features"]}
+    day = (pd.Timestamp.today() if today is None else pd.Timestamp(today)).strftime("%Y-%m-%d")
+    new = []
+    for feature in _challenge_view(challenge_id, api_key)["features"]:
+        props = feature["properties"]
+        name = str(props["mr_taskName"])
+        if props["mr_taskStatus"] in statuses and name not in known:
+            known.add(name)
+            new.append(
+                {
+                    "type": "Feature",
+                    "id": name,
+                    "geometry": feature["geometry"],
+                    "properties": {"status": props["mr_taskStatus"], "recorded": day},
+                }
+            )
+    if new:
+        listed = {**listed, "features": [*listed["features"], *new]}
+        write_geojson(listed, path, verbose=False)
+    if verbose:
+        gesamt, neu = (f"{n:,}".replace(",", ".") for n in (len(listed["features"]), len(new)))
+        print(f"absichtlich geschlossen: {gesamt}, davon neu eingetragen: {neu}")
+    if not listed["features"]:
+        return gpd.GeoDataFrame({"id": []}, geometry=gpd.GeoSeries([], crs="EPSG:4326"))
+    gdf = gpd.GeoDataFrame.from_features(listed["features"], crs="EPSG:4326")
+    gdf["id"] = [str(f["id"]) for f in listed["features"]]
+    return gdf
+
+
+def drop_closed_on_purpose(signs, listed, radius_m, metric_crs=METRISCHES_CRS, verbose=True):
+    """Drop the signs named on the list of record_closed_tasks or within `radius_m` of one.
+
+    By name, because MapRoulette would reopen the closed task as Created; by distance,
+    because Mapillary often detects the same sign again under a new id.
+    """
+    if listed.empty:
+        return signs
+    behalten = signs[~signs["id"].astype(str).isin(set(listed["id"]))].reset_index(drop=True)
+    behalten = drop_near_existing_tasks(behalten, listed, radius_m, metric_crs=metric_crs, verbose=False)
+    if verbose:
+        print(f"absichtlich geschlossen, Name oder in {radius_m:.0f} m: {len(signs) - len(behalten):,}".replace(",", "."))
+    return behalten
+
+
 def carry_over_tasks(challenge_id, api_key, statuses, verbose=True):
     """The tasks of a challenge in `statuses`, as features to upload again unchanged.
 

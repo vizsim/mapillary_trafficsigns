@@ -810,3 +810,58 @@ def test_add_tasks_refuses_an_id_twice():
     assert campaign.add_tasks(collection, [{"id": "2"}])["features"] == [{"id": "1"}, {"id": "2"}]
     with pytest.raises(ValueError):
         campaign.add_tasks(collection, [{"id": "1"}])
+
+
+def test_a_task_closed_on_purpose_never_comes_back(monkeypatch, tmp_path):
+    """54768 closes its skipped and too-hard tasks for good by leaving them out of the upload.
+
+    MapRoulette makes them Disabled and reopens a Disabled task - as Created - if its id is
+    in a later upload. So they go on a list first, and the list keeps out the same
+    detection (by name) and another one of the same sign (within 30 m). A task closed
+    only because it went stale is Disabled too, but not on the list: it may come back.
+    """
+    statuses = {"111": "Skipped", "222": "Too_Hard", "333": "Created"}
+    features = [
+        {
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [13.4 + 0.01 * i, 52.5]},
+            "properties": {"mr_taskId": i, "mr_taskName": name, "mr_taskStatus": status},
+        }
+        for i, (name, status) in enumerate(statuses.items())
+    ]
+    monkeypatch.setattr(
+        campaign.requests, "get", lambda *a, **k: _Json({"type": "FeatureCollection", "features": features})
+    )
+    liste = tmp_path / "closed_on_purpose.geojson"
+
+    listed = campaign.record_closed_tasks(liste, 54768, "key", ("Skipped", "Too_Hard"), today="2026-12-05", verbose=False)
+    assert sorted(listed["id"]) == ["111", "222"]
+
+    # After the upload both are Disabled, like the stale 333; the list stays as it was.
+    for feature in features:
+        feature["properties"]["mr_taskStatus"] = "Disabled"
+    listed = campaign.record_closed_tasks(liste, 54768, "key", ("Skipped", "Too_Hard"), verbose=False)
+    assert sorted(listed["id"]) == ["111", "222"]
+    assert {f["properties"]["recorded"] for f in campaign.read_geojson(liste)["features"]} == {"2026-12-05"}
+
+    candidates = gpd.GeoDataFrame(
+        {
+            "id": ["111", "777", "333", "888"],
+            "geometry": [
+                Point(13.4, 52.5),  # the skipped detection itself
+                Point(13.4101, 52.5),  # another detection 7 m from the too-hard task
+                Point(13.42, 52.5),  # the stale one, seen again: may come back
+                Point(13.4201, 52.5),  # 7 m from the stale one: may come
+            ],
+        },
+        crs="EPSG:4326",
+    )
+    left = campaign.drop_closed_on_purpose(candidates, listed, radius_m=30, verbose=False)
+    offene_status = ("Created", "Disabled")
+    existing = campaign.load_challenge_tasks(54768, "key", statuses_to_keep=campaign.blocking_statuses(offene_status))
+    left = campaign.drop_near_existing_tasks(left, existing, radius_m=30, verbose=False)
+    left = campaign.drop_known_task_names(
+        left, campaign.challenge_task_names(54768, "key"), offene_status=offene_status, verbose=False
+    )
+
+    assert list(left["id"]) == ["333", "888"]
