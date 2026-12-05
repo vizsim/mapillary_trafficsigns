@@ -158,6 +158,13 @@ def test_months_seen_zaehlt_kalendermonate():
     assert list(campaign.months_seen(signs)) == [1, 0, 1]
 
 
+def test_rolling_seen_after_is_one_year_before_the_run():
+    assert campaign.rolling_seen_after(today="2026-12-05") == "2025-12-05"
+    assert campaign.rolling_seen_after(years=2, today="2026-12-05 23:59") == "2024-12-05"
+    # 29 February has no twin a year earlier: pandas falls back to the 28th.
+    assert campaign.rolling_seen_after(today="2028-02-29") == "2027-02-28"
+
+
 def test_filter_stable_signs_siebt_frisch_und_kurzlebig_aus():
     signs = gpd.GeoDataFrame(
         {

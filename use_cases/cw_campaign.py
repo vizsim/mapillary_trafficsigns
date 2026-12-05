@@ -60,6 +60,7 @@ from campaign import (  # noqa: F401
     newest_image_ids,
     print_comparison,
     read_geojson,
+    rolling_seen_after,
     sync_features,
     write_geojson,
 )

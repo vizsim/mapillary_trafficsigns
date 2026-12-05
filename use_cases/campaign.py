@@ -268,6 +268,18 @@ def months_seen(signs):
     return ((last.dt.year - first.dt.year) * 12 + (last.dt.month - first.dt.month)).abs()
 
 
+def rolling_seen_after(years=1, today=None):
+    """The last-seen cutoff of a campaign round: `years` before the day of the run.
+
+    A fixed date ages with every round, so tasks for signs not seen for ever longer
+    keep coming back; the rolling one keeps the window the same. Returns
+    "YYYY-MM-DD", the form `filter_stable_signs` compares `last_seen_at` with.
+    `today` is there for the tests.
+    """
+    today = pd.Timestamp.today() if today is None else pd.Timestamp(today)
+    return (today.normalize() - pd.DateOffset(years=years)).strftime("%Y-%m-%d")
+
+
 def filter_stable_signs(signs, seen_after, min_months, verbose=True):
     """Nur Schilder behalten, die zuletzt nach `seen_after` und lange genug gesehen wurden.
 
