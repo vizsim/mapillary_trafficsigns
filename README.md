@@ -111,6 +111,9 @@ All use-cases follow the same general workflow:
 2. **Filter** by specific criteria (e.g., sign type, proximity, absence in OSM).
 3. **Validate & map** missing or incorrect data in OSM via structured MapRoulette tasks.
 
+When each challenge was last refreshed and how many of its tasks are done:
+[use_cases/README.md](use_cases/README.md#status).
+
 ### 🚦 Traffic Sign-based Use-Cases
 
 #### 🚲 Bicycle Infrastructure Completion
