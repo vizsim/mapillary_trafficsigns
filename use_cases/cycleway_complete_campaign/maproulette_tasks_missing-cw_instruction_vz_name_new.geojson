@@ -3,889 +3,169 @@
   "features": [
     {
       "type": "Feature",
-      "id": "1408102294377180",
+      "id": "330635502016806",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.515999913215637,
-          52.36300545453054
+          13.365243673324585,
+          51.548840339393735
         ]
       },
       "properties": {
-        "image_id": "2923483501353964",
+        "image_id": "932094529920171",
         "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 28 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2923483501353964&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **27.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.363005/13.516&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1235658008357057",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.376981019973755,
-          52.578054872153245
-        ]
-      },
-      "properties": {
-        "image_id": "2591246261304832",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 25 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2591246261304832&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **13.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.578055/13.376981&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1136093491668476",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.377072215080261,
-          52.55463311662194
-        ]
-      },
-      "properties": {
-        "image_id": "1380694590879555",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1380694590879555&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **15.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.554633/13.377072&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=932094529920171&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **31.07.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.54884/13.365244&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
         "priority": 0,
         "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "625368129823564",
+      "id": "6603361093027081",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.390966057777405,
-          52.566640652063086
+          13.289594650268555,
+          52.590420998239665
         ]
       },
       "properties": {
-        "image_id": "2061307357815332",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2061307357815332&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **18.04.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.566641/13.390966&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "477340710008568",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.393728733062744,
-          52.541284655527136
-        ]
-      },
-      "properties": {
-        "image_id": "1662572465209824",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1662572465209824&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **04.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.541285/13.393729&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "751236950673281",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.388680815696716,
-          52.52738711379621
-        ]
-      },
-      "properties": {
-        "image_id": "1776752540213714",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1776752540213714&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.527387/13.388681&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1401956317754386",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.38859498500824,
-          52.5273512140042
-        ]
-      },
-      "properties": {
-        "image_id": "917339951149151",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=917339951149151&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **23.09.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.527351/13.388595&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1382716329641053",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.41328740119934,
-          52.53235405665674
-        ]
-      },
-      "properties": {
-        "image_id": "1827943015044616",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1827943015044616&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **08.09.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.532354/13.413287&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "901745961602365",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.411892652511597,
-          52.49889956606148
-        ]
-      },
-      "properties": {
-        "image_id": "1589406218475619",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 27 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1589406218475619&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **24.01.2024**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.4989/13.411893&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "163845388991280",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.553078770637512,
-          52.469439325746976
-        ]
-      },
-      "properties": {
-        "image_id": "1367493418787679",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1367493418787679&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **08.09.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.469439/13.553079&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1461326131971482",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.152442812919617,
-          49.07937227308199
-        ]
-      },
-      "properties": {
-        "image_id": "1939754440192353",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1939754440192353&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **10.04.2025**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.079372/9.152443&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1382576166349360",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.152587652206421,
-          49.07937227308199
-        ]
-      },
-      "properties": {
-        "image_id": "1467052994747698",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1467052994747698&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **10.04.2025**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.079372/9.152588&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1055076115780502",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.1798335313797,
-          49.05899529684851
-        ]
-      },
-      "properties": {
-        "image_id": "1776416563473930",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1776416563473930&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.11.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.058995/9.179834&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "784576517239573",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.76833701133728,
-          49.01100015057801
-        ]
-      },
-      "properties": {
-        "image_id": "1179727948058599",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1179727948058599&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **29.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.011/9.768337&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1943962603031786",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.788845181465149,
-          48.971505832920116
-        ]
-      },
-      "properties": {
-        "image_id": "2046824663371336",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2046824663371336&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **20.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/48.971506/9.788845&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "900338244999982",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.158807635307312,
-          48.66102869193611
-        ]
-      },
-      "properties": {
-        "image_id": "1576265860706414",
+        "image_id": "1457857116471498",
         "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1576265860706414&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **31.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/48.661029/10.158808&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "2530800397215400",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.294355750083923,
-          48.42462990987366
-        ]
-      },
-      "properties": {
-        "image_id": "1816226226254476",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1816226226254476&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **03.11.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/48.42463/10.294356&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "762327539256616",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.446120500564575,
-          48.33960657320631
-        ]
-      },
-      "properties": {
-        "image_id": "952842261153850",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=952842261153850&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **30.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/48.339607/10.446121&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "358899266715180",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.955305695533752,
-          49.93590582734606
-        ]
-      },
-      "properties": {
-        "image_id": "1686682475996265",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1686682475996265&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **07.06.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.935906/10.955306&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "32964942456452986",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.025418639183044,
-          49.97018314896985
-        ]
-      },
-      "properties": {
-        "image_id": "1127922533313245",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1127922533313245&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **23.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.970183/11.025419&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1259585508755134",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.23625385761261,
-          50.081299810486655
-        ]
-      },
-      "properties": {
-        "image_id": "1508982577218371",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1508982577218371&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **18.07.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/50.0813/8.236254&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "210215584804349",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.773478865623474,
-          50.09023186860233
-        ]
-      },
-      "properties": {
-        "image_id": "1280670153421166",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 26 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1280670153421166&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **14.04.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/50.090232/8.773479&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 25 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1457857116471498&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **09.11.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.590421/13.289595&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
         "priority": 1,
         "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "1029899330747383",
+      "id": "317832783028981",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.853918313980103,
-          50.07590879203741
+          8.580247163772583,
+          49.119602608960975
         ]
       },
       "properties": {
-        "image_id": "2457652444710053",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2457652444710053&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **16.04.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/50.075909/8.853918&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "image_id": "29806611732263767",
+        "Verkehrzeichen": "240",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=29806611732263767&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **24.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.119603/8.580247&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
         "priority": 0,
         "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "1323167618902019",
+      "id": "318155682996691",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.133192777633667,
-          51.7692972414539
+          8.581438064575195,
+          49.119093523531035
         ]
       },
       "properties": {
-        "image_id": "1712501046844186",
+        "image_id": "1117365014468752",
         "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 28 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1712501046844186&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **09.03.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.769297/6.133193&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1117365014468752&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **24.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.119094/8.581438&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "priority": 0,
+        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "4134600133420071",
+      "id": "404268237817852",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.156356334686279,
-          51.875623278451
+          8.582972288131714,
+          49.1182754649644
         ]
       },
       "properties": {
-        "image_id": "1347219574013682",
+        "image_id": "1691210286009216",
+        "Verkehrzeichen": "240",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1691210286009216&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **24.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.118275/8.582972&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "priority": 0,
+        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "397511199929887",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.583020567893982,
+          49.11826142092269
+        ]
+      },
+      "properties": {
+        "image_id": "1158400816731129",
         "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 26 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1347219574013682&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **22.06.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.875623/6.156356&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "28605378015776637",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.279979348182678,
-          51.63104466708114
-        ]
-      },
-      "properties": {
-        "image_id": "1696914631483524",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1696914631483524&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **22.03.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.631045/6.279979&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1158400816731129&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **24.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.118261/8.583021&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
         "priority": 0,
         "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "687760600632472",
+      "id": "1469693227251632",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.313415765762329,
-          51.82599457732056
+          9.208157658576965,
+          49.14683632525296
         ]
       },
       "properties": {
-        "image_id": "1692583092008068",
+        "image_id": "1767435237690774",
         "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 27 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1692583092008068&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **22.06.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.825995/6.313416&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1767435237690774&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **22.11.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/49.146836/9.208158&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "priority": 0,
+        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "1332341411325552",
+      "id": "269485469477346",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.367215514183044,
-          51.46172477748479
+          7.2607773542404175,
+          52.35911688832212
         ]
       },
       "properties": {
-        "image_id": "1779399216388287",
+        "image_id": "1691901159269226",
         "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1779399216388287&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **23.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.461725/6.367216&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1691901159269226&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **11.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/52.359117/7.260777&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
         "priority": 0,
         "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "1584786039148589",
+      "id": "24705291929104213",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.408709287643433,
-          51.442111686343765
+          6.267796754837036,
+          51.756269017077614
         ]
       },
       "properties": {
-        "image_id": "4610814032539055",
+        "image_id": "1646827733602157",
         "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 27 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=4610814032539055&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **22.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.442112/6.408709&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "902601517470796",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.476832032203674,
-          51.72992884002434
-        ]
-      },
-      "properties": {
-        "image_id": "1237311575040950",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1237311575040950&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **23.06.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.729929/6.476832&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1646827733602157&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **24.11.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.756269/6.267797&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
         "priority": 0,
         "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "1629564424122798",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.473388075828552,
-          51.7303640925428
-        ]
-      },
-      "properties": {
-        "image_id": "1495377675056287",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1495377675056287&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **23.06.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.730364/6.473388&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "25802869379361526",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.510263085365295,
-          51.505894383527476
-        ]
-      },
-      "properties": {
-        "image_id": "1007922238393294",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1007922238393294&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **29.05.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.505894/6.510263&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "475166625009168",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.625903844833374,
-          51.65898322086994
-        ]
-      },
-      "properties": {
-        "image_id": "1788440555622706",
-        "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 28 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1788440555622706&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **03.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.658983/6.625904&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "678917851235645",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.648252010345459,
-          51.66069366067893
-        ]
-      },
-      "properties": {
-        "image_id": "2793477354373007",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2793477354373007&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **19.07.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.660694/6.648252&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "668336734377321",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.638687252998352,
-          51.53275870658308
-        ]
-      },
-      "properties": {
-        "image_id": "2192660624903370",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2192660624903370&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **28.05.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.532759/6.638687&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1107197213127428",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.6966551542282104,
-          51.8267703948772
-        ]
-      },
-      "properties": {
-        "image_id": "904706375637004",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=904706375637004&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **15.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.82677/6.696655&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "2337466516685889",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.684633493423462,
-          51.63552638065369
-        ]
-      },
-      "properties": {
-        "image_id": "1704139644412084",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 29 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1704139644412084&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **06.11.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.635526/6.684633&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "470915862671156",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.706777811050415,
-          51.56107458760911
-        ]
-      },
-      "properties": {
-        "image_id": "2980140505522068",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2980140505522068&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.561075/6.706778&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "564497299363454",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.71339213848114,
-          51.5507450692115
-        ]
-      },
-      "properties": {
-        "image_id": "2046004709455696",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2046004709455696&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.550745/6.713392&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "140299691735405",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.716905832290649,
-          51.53953570564914
-        ]
-      },
-      "properties": {
-        "image_id": "37592981500346251",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=37592981500346251&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.539536/6.716906&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "737917880518836",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.718263030052185,
-          51.53806093503363
-        ]
-      },
-      "properties": {
-        "image_id": "28385335844403458",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=28385335844403458&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.538061/6.718263&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "737917867185504",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.7192018032073975,
-          51.53651270812975
-        ]
-      },
-      "properties": {
-        "image_id": "1094304886273871",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1094304886273871&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.536513/6.719202&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "631072891463962",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.71815037727356,
-          51.537827369692934
-        ]
-      },
-      "properties": {
-        "image_id": "2074456160100416",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2074456160100416&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.537827/6.71815&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "469591684519686",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.716825366020203,
-          51.53936887879121
-        ]
-      },
-      "properties": {
-        "image_id": "2515545372281741",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2515545372281741&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.539369/6.716825&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "514213616656679",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.729233264923096,
-          51.47906432703459
-        ]
-      },
-      "properties": {
-        "image_id": "1265472045553464",
-        "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1265472045553464&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **03.03.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.479064/6.729233&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "513414023403305",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.7291259765625,
-          51.47876363941498
-        ]
-      },
-      "properties": {
-        "image_id": "936697322087115",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=936697322087115&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **03.03.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.478764/6.729126&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "149284447548309",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.75209641456604,
-          51.54305227349863
-        ]
-      },
-      "properties": {
-        "image_id": "1754938362548155",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1754938362548155&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **02.05.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.543052/6.752096&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1406318383143559",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.75209105014801,
-          51.54310231756949
-        ]
-      },
-      "properties": {
-        "image_id": "892854803768348",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=892854803768348&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **02.05.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.543102/6.752091&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1027450025563604",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.772545576095581,
-          51.48841472254199
-        ]
-      },
-      "properties": {
-        "image_id": "1653661216070941",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1653661216070941&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **18.02.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.488415/6.772546&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1317081652273758",
+      "id": "714872783996064",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -894,279 +174,27 @@
         ]
       },
       "properties": {
-        "image_id": "330634632894763",
+        "image_id": "863905095413400",
         "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=330634632894763&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.01.2016**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.462961/6.774938&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=863905095413400&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.01.2016**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.462961/6.774938&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
         "priority": 0,
         "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
     },
     {
       "type": "Feature",
-      "id": "1651518035761374",
+      "id": "236726268376051",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.863633394241333,
-          51.851016244839116
+          7.015494704246521,
+          51.40077528007956
         ]
       },
       "properties": {
-        "image_id": "1059526870272484",
-        "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1059526870272484&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **15.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.851016/6.863633&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "570103552692186",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.86371922492981,
-          51.85062854656411
-        ]
-      },
-      "properties": {
-        "image_id": "1666952598323969",
-        "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1666952598323969&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **15.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.850629/6.863719&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1259780065132170",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.947211027145386,
-          51.82100449121384
-        ]
-      },
-      "properties": {
-        "image_id": "3211569069030394",
+        "image_id": "29559585286982618",
         "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=3211569069030394&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **15.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.821004/6.947211&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "888691186683621",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.030284404754639,
-          51.52937149729027
-        ]
-      },
-      "properties": {
-        "image_id": "1518900582950748",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1518900582950748&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **21.05.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.529371/7.030284&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "714450046457854",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.021942734718323,
-          51.45459189591244
-        ]
-      },
-      "properties": {
-        "image_id": "897002773202174",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=897002773202174&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **28.02.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.454592/7.021943&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "2866377307015882",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.051307559013367,
-          51.57330554533593
-        ]
-      },
-      "properties": {
-        "image_id": "2311259293019038",
-        "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2311259293019038&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **18.07.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.573306/7.051308&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1093420279321712",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.151927947998047,
-          51.49683478466153
-        ]
-      },
-      "properties": {
-        "image_id": "985136424267091",
-        "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=985136424267091&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **28.05.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.496835/7.151928&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "772990578449658",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.188604474067688,
-          51.73351705624165
-        ]
-      },
-      "properties": {
-        "image_id": "1180158454317547",
-        "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1180158454317547&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **23.07.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.733517/7.188604&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1693545808011999",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.187440395355225,
-          51.73312502425736
-        ]
-      },
-      "properties": {
-        "image_id": "1015040951361644",
-        "Verkehrzeichen": "241",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:241** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **ca. 26 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1015040951361644&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **23.07.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.733125/7.18744&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:241](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:241)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 1,
-        "name": "🟨 Task mit mittlerer Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "275299522289211",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.189886569976807,
-          51.50798120875359
-        ]
-      },
-      "properties": {
-        "image_id": "1787539515587898",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1787539515587898&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **28.08.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.507981/7.189887&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "312813180250988",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.406662702560425,
-          51.678419864128045
-        ]
-      },
-      "properties": {
-        "image_id": "2381990325942463",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=2381990325942463&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **03.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.67842/7.406663&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "3830796883636132",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.515930533409119,
-          51.73266986421305
-        ]
-      },
-      "properties": {
-        "image_id": "26601089012897968",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=26601089012897968&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **17.06.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.73267/7.515931&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "845192783011750",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.676814794540405,
-          51.9719439698909
-        ]
-      },
-      "properties": {
-        "image_id": "987307170304321",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=987307170304321&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **23.04.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.971944/7.676815&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "242167521979803",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.931844472885132,
-          54.66773843788377
-        ]
-      },
-      "properties": {
-        "image_id": "27735277582762463",
-        "Verkehrzeichen": "237",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:237** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=27735277582762463&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **05.06.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/54.667738/9.931844&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:237](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:237)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
-        "priority": 0,
-        "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "1550048849534412",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.719807624816895,
-          50.72181666946574
-        ]
-      },
-      "properties": {
-        "image_id": "1542201047663311",
-        "Verkehrzeichen": "240",
-        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=1542201047663311&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **12.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/50.721817/12.719808&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
+        "instruction": "\n### 🚧 Aufgabe: Verkehrszeichen **DE:240** überprüfen und Radinfra hinzufügen\n\nBitte schaue dir den Bereich rund um dieses erkannte Verkehrszeichen an. Vermutlich fehlt hier eine Radinfrastruktur, die du hinzufügen kannst. Die nächste OSM-Radinfra ist **mehr als 30 m** entfernt.\n\n---\n\n### 🖼️ Bild & Karte\n\n- 📷 [**Mapillary-Bild anzeigen**](https://www.mapillary.com/app/?pKey=29559585286982618&focus=photo&trafficSign[]=regulatory--bicycles-only--g1&trafficSign[]=regulatory--shared-path-pedestrians-and-bicycles--g1&trafficSign[]=regulatory--dual-path-bicycles-and-pedestrians--g1&trafficSign[]=regulatory--dual-path-pedestrians-and-bicycles--g1&trafficSign[]=complementary--except-bicycles--g1&trafficSign[]=complementary--bike-route--g1&trafficSign[]=regulatory--pedestrians-only--g1)  \n(Das ist die neueste Aufnahme, auf der das Zeichen erkannt wurde: **26.10.2026**.)\n\n- 🗺️ [**In radinfra.de bzw. TILDA ansehen**](https://tilda-geo.de/regionen/radinfra?map=17.4/51.400775/7.015495&config=pdqyyt.7h3d.16g9vk&v=2&data=mapillary-cycleway-traffic-signs)  \n(Hinweis: Ist hilfreich um den aktuellen Stand der Radinfrastruktur vor Ort zu prüfen.)\n\n---\n\n### 📚 Nützliche Links\n\n- 🛑 [**Traffic Sign Tool** – DE:240](https://trafficsigns.osm-verkehrswende.org/DE?signs=DE:240)\n- 🚴 [**OSM-Wiki: Radverkehrsanlagen kartieren**](https://wiki.openstreetmap.org/wiki/DE:Bicycle/Radverkehrsanlagen_kartieren)\n- 📷 [**Chrome Browser plugin: Mapillary Traffic Sign & Image ID Copier**](https://chromewebstore.google.com/detail/mapillary-traffic-sign-im/eagencdgcmgechomeedlbkhfcihdjhdg)\n\n---\n\nViel Erfolg beim Prüfen und Mappen! 🗺️\n",
         "priority": 0,
         "name": "🟩 Task mit hoher Wahrscheinlichkeit valide"
       }
