@@ -36,8 +36,8 @@ maproulette_tasks.ipynb
 > extracts for only about 90 days.
 
 A new round: run the notebook, commit the GeoJSON, then upload it in MapRoulette under
-"Update tasks". MapRoulette no longer fetches tasks from a URL (December 2026). The file
-carries the skipped tasks along unchanged (see below). Uploading through the API instead
+"Update tasks". MapRoulette no longer fetches tasks from a URL (December 2026). The upload
+closes the skipped and too-hard tasks on purpose (see below). Uploading through the API instead
 is built in, but waits for MapRoulette — see the
 [pedestrian-crossing README](../pedestrian_crossing_campaign/README.md#uploading-through-the-api).
 
@@ -51,24 +51,36 @@ is built in, but waits for MapRoulette — see the
 | Clipped to | the German border |
 | No way within 30 m carrying | a key of the sign's group (`ar.SCHLUESSEL`), any value |
 | Ways that count | every way with such a key, areas like parking lots included (`nur_strassen = False`) |
-| Existing tasks that block | all but Fixed and Created, within 30 m — skipped ones too |
-| Names of tasks in the challenge that are not Created | dropped — MapRoulette would update that task in place |
-| Skipped and Too_Hard tasks | back into the file unchanged (`behalten_status`), so the upload leaves them as they are |
+| Tasks closed on purpose | on the list `closed_on_purpose.geojson`; a sign with their name or within 30 m is dropped |
+| Existing tasks that block | all but Fixed, Created and Disabled, within 30 m (`campaign.blocking_statuses`) |
+| Names of tasks in the challenge that are neither Created nor Disabled | dropped — MapRoulette would update that task in place |
+| Skipped and Too_Hard tasks | listed, then left out of the file, so the upload closes them |
 
 Which keys count: a no-bicycles sign (254) is answered by `bicycle=*`, `vehicle=*` or
 `access=*` on a way nearby, a no-pedestrians sign (259) by `foot=*` or `access=*`, and so on.
 The value does not matter, so `bicycle=yes` next to a no-bicycles sign counts as mapped.
 
-Unlike the other campaigns, only Created counts as open here (`offene_status`). Mappers
-skipped over a thousand tasks of 54768, and those spots are not to come back as open tasks:
-a skipped task blocks new ones within 30 m, and a sign whose id names it stays out of the
-file of new tasks.
+Mappers skipped over a thousand tasks of 54768, and those spots are not to come back. Since
+05.12.2026 they are not to be shown any more either, nor the tasks marked too hard.
 
 An upload ("Update tasks") closes every open task whose id is missing from the file -
-Created, Skipped and Too_Hard alike; they get status 9 (Disabled). A task whose id is in the
-file keeps its status. So the notebook adds the skipped and too-hard tasks to the file as
-MapRoulette holds them (`campaign.carry_over_tasks`): they stay skipped and never come back as
-Created. Only Created tasks that are no longer candidates get closed.
+Created, Skipped and Too_Hard alike; they get status 9 (Disabled). MapRoulette reopens a
+Disabled task, as Created, if its id is in a later upload. Disabled alone does not say why
+a task was closed, so the notebook writes every skipped and too-hard task to
+`closed_on_purpose.geojson` (name, position, status, day) before the file is written
+(`campaign.record_closed_tasks`), and leaves them out of it. Whatever is on that list stays
+out for good: a sign with its name, or within 30 m of it - Mapillary often detects the same
+sign again under a new id (`campaign.drop_closed_on_purpose`). To bring a spot back, take it
+off the list.
+
+A task closed only because it had gone stale (no longer a candidate) is Disabled but not on
+the list. It does not block, and if its sign is a candidate again, it is reopened - that is
+why `offene_status` is Created and Disabled here. On 05.12.2026 letting those block would have
+cost 59 valid tasks near 156 stale ones. `test_a_task_closed_on_purpose_never_comes_back` in
+`../test_campaign.py` holds both rules in place.
+
+Run the notebook right before the upload: a task skipped in between is closed without
+being listed.
 
 On the Mapillary data of 14.10.2026 and the OSM extract of 17.10.2026 this gave 2,044 new
 tasks, none within 30 m of a skipped one. Most are DE:253 (no heavy goods vehicles) and

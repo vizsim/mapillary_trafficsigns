@@ -94,15 +94,20 @@ und alle erledigten behalten ihren Status. Am 05.12. mit 52916 und 53882 so beob
 Aufgaben geschlossen, Too_Hard eingeschlossen. Dazu verlangt `challenge/view` eine bbox
 (✅ `368bc74`).
 
-- ✅ 05.12.: 54768 nimmt Skipped und Too_Hard unverändert in die Datei
-  (`campaign.carry_over_tasks`), damit sie nicht geschlossen werden.
+- ✅ 05.12.: 54768 schließt seine Skipped- und Too_Hard-Aufgaben per Upload (Entscheidung
+  des Users: Mapper sollen sie nicht mehr sehen). Vorher stehen sie in
+  `closed_on_purpose.geojson` (`campaign.record_closed_tasks`); was dort steht, sperrt für
+  immer, per Name und in 30 m (`campaign.drop_closed_on_purpose`). Nur veraltet
+  Geschlossenes (Disabled, nicht auf der Liste) darf zurück.
+  `test_a_task_closed_on_purpose_never_comes_back` sichert beides. `campaign.carry_over_tasks`
+  bleibt für Kampagnen, die offene Aufgaben behalten wollen.
 - ✅ 05.12.: Die Status-Tabelle in `use_cases/README.md` zählt Status 9 als eigene Spalte.
-- **Offen:** `Disabled` in `load_challenge_tasks` und `drop_known_task_names` richtig
-  behandeln. Heute blockiert eine vom Upload geschlossene Aufgabe ihre Stelle (30 m), und
-  ihr Name gilt als erledigt: Die Stelle käme nie wieder, auch wenn das Zeichen wieder
-  gesehen wird und OSM weiter nichts hat. Vorschlag: `Disabled` blockiert nicht, der Name
-  darf zurück in die Datei (MapRoulette öffnet die Aufgabe dann wieder). Betrifft ab der
-  nächsten Runde 52916 (2), 53882 (157) und 54768 (156 nach dem Upload).
+- **Offen, nur für die Radwege-Kampagnen (52916, 53882):** Dort sperrt eine vom Upload
+  geschlossene Aufgabe heute ebenfalls ihre Stelle (Standard von `load_challenge_tasks`),
+  und ihr Name gilt als erledigt: Die Stelle käme nie wieder, auch wenn das Zeichen wieder
+  gesehen wird und OSM weiter nichts hat. Ob das dort so bleiben soll, entscheidet der User;
+  wenn nicht: `Disabled` in `offene_status` aufnehmen wie bei 54768 (sperrt dann nicht,
+  der Name darf zurück, MapRoulette öffnet die Aufgabe wieder als Created).
 - **Offen:** Texte der übrigen Kampagnen (pc, pc-marking, t30, ms; in den cw-Notebooks der
   Kommentar „the rebuild refreshes them“), die noch „Rebuild tasks“, „remove unmatched“
   oder `remoteGeoJson` beschreiben. Bei t30 erledigt der Upload jetzt von selbst, was
