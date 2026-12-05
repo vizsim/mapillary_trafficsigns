@@ -46,7 +46,7 @@ Uploading through the API instead is built in, but waits for MapRoulette — see
 | Step | Setting |
 | --- | --- |
 | Signs | `ar.ZEICHEN` — 250, 251, 253, 254, 255, 259, 260 |
-| Last seen after | `2025-07-01` |
+| Last seen after | one year before the run (`campaign.rolling_seen_after`) |
 | First to last sighting | at least 9 months |
 | Clipped to | the German border |
 | No way within 30 m carrying | a key of the sign's group (`ar.SCHLUESSEL`), any value |
