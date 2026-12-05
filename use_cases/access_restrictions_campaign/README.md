@@ -29,16 +29,16 @@ is specific to this one — the signs, which OSM keys count for each, the task t
     →  ../utils/processed_osm_files/processed_access_restrictions_germany_<date>.parquet
 
 maproulette_tasks.ipynb
-    →  maproulette_tasks_missing-access-restrictions.geojson   (MapRoulette fetches it from GitHub)
+    →  maproulette_tasks_missing-access-restrictions.geojson   (uploaded by hand in MapRoulette)
 ```
 
 > **Mind `set_date`.** It appears in both notebooks and has to match. Geofabrik keeps daily
 > extracts for only about 90 days.
 
-A new round: run the notebook, commit and push the GeoJSON, then "Rebuild tasks" in
-MapRoulette — **without "remove unmatched"**, which would delete the skipped tasks (see
-below). The file keeps its name, because the challenge's source URL points to it.
-Uploading through the API instead is built in, but waits for MapRoulette — see the
+A new round: run the notebook, commit the GeoJSON, then upload it in MapRoulette under
+"Update tasks". MapRoulette no longer fetches tasks from a URL (December 2026). The file
+carries the skipped tasks along unchanged (see below). Uploading through the API instead
+is built in, but waits for MapRoulette — see the
 [pedestrian-crossing README](../pedestrian_crossing_campaign/README.md#uploading-through-the-api).
 
 ## Selection
@@ -53,6 +53,7 @@ Uploading through the API instead is built in, but waits for MapRoulette — see
 | Ways that count | every way with such a key, areas like parking lots included (`nur_strassen = False`) |
 | Existing tasks that block | all but Fixed and Created, within 30 m — skipped ones too |
 | Names of tasks in the challenge that are not Created | dropped — MapRoulette would update that task in place |
+| Skipped and Too_Hard tasks | back into the file unchanged (`behalten_status`), so the upload leaves them as they are |
 
 Which keys count: a no-bicycles sign (254) is answered by `bicycle=*`, `vehicle=*` or
 `access=*` on a way nearby, a no-pedestrians sign (259) by `foot=*` or `access=*`, and so on.
@@ -61,8 +62,13 @@ The value does not matter, so `bicycle=yes` next to a no-bicycles sign counts as
 Unlike the other campaigns, only Created counts as open here (`offene_status`). Mappers
 skipped over a thousand tasks of 54768, and those spots are not to come back as open tasks:
 a skipped task blocks new ones within 30 m, and a sign whose id names it stays out of the
-file. A rebuild without "remove unmatched" then only adds new places and leaves the skipped
-tasks as they are. With "remove unmatched", MapRoulette would delete every skipped task first.
+file of new tasks.
+
+An upload ("Update tasks") closes every open task whose id is missing from the file -
+Created, Skipped and Too_Hard alike; they get status 9 (Disabled). A task whose id is in the
+file keeps its status. So the notebook adds the skipped and too-hard tasks to the file as
+MapRoulette holds them (`campaign.carry_over_tasks`): they stay skipped and never come back as
+Created. Only Created tasks that are no longer candidates get closed.
 
 On the Mapillary data of 14.10.2026 and the OSM extract of 17.10.2026 this gave 2,044 new
 tasks, none within 30 m of a skipped one. Most are DE:253 (no heavy goods vehicles) and
