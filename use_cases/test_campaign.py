@@ -623,9 +623,11 @@ class _FakeMapRoulette:
         self.verliert = set(verliert)  # names the import drops silently, as MapRoulette can
         self.uploads = []
 
-    def get(self, url, headers=None, timeout=None):
+    def get(self, url, params=None, headers=None, timeout=None):
         assert headers == {"apiKey": "key"}
         if "/challenge/view/" in url:
+            # Without a bbox the real endpoint answers 400 since December 2026.
+            assert params == {"bbox": campaign.VIEW_BBOX}
             features = [{"properties": {"mr_taskName": n, "mr_taskStatus": s}} for n, s in self.tasks.items()]
             return _Json({"type": "FeatureCollection", "features": features})
         return _Json({"id": 53589, "status": self.status})
@@ -745,3 +747,27 @@ def test_drop_known_task_names_can_leave_skipped_tasks_alone():
 
 def test_task_status_knows_every_open_state():
     assert set(campaign.OFFENE_STATUS) <= set(campaign.TASK_STATUS)
+
+
+def test_challenge_view_asks_with_a_bbox_and_lists_each_task_once(monkeypatch):
+    def feature(task_id, name, status):
+        return {
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [13.4, 52.5]},
+            "properties": {"mr_taskId": task_id, "mr_taskName": name, "mr_taskStatus": status},
+        }
+
+    # As on 05.12.2026: the same task twice, row for row.
+    features = [feature(1, "111", "Fixed"), feature(1, "111", "Fixed"), feature(2, "222", "Not_An_Issue")]
+    calls = []
+
+    def get(url, params=None, headers=None, timeout=None):
+        calls.append(params)
+        return _Json({"type": "FeatureCollection", "features": features})
+
+    monkeypatch.setattr(campaign.requests, "get", get)
+
+    assert campaign.challenge_task_names(52916, "key") == {"111": "Fixed", "222": "Not_An_Issue"}
+    blockierend = campaign.load_challenge_tasks(52916, "key")
+    assert list(blockierend["mr_taskName"]) == ["222"]
+    assert calls == [{"bbox": campaign.VIEW_BBOX}] * 2

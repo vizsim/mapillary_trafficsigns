@@ -558,13 +558,7 @@ def load_challenge_tasks(challenge_id, api_key, statuses_to_keep=None):
     "false positive" oder "already fixed" markierte Stelle soll nicht in der
     naechsten Runde wieder auftauchen.
     """
-    response = requests.get(
-        f"https://maproulette.org/api/v2/challenge/view/{challenge_id}",
-        headers={"apiKey": api_key},
-        timeout=120,
-    )
-    response.raise_for_status()
-    tasks = gpd.GeoDataFrame.from_features(response.json(), crs="EPSG:4326")
+    tasks = gpd.GeoDataFrame.from_features(_challenge_view(challenge_id, api_key), crs="EPSG:4326")
     if statuses_to_keep is None:
         tasks = tasks[~tasks["mr_taskStatus"].isin(["Fixed", "Created", "Skipped"])]
     else:
@@ -591,6 +585,32 @@ def drop_near_existing_tasks(signs, existing, radius_m=30.0, metric_crs=METRISCH
 
 MAPROULETTE_API = "https://maproulette.org/api/v2/"
 
+# challenge/view answers 400 without a bbox (seen on 05.12.2026, fine on 20.11.).
+# The whole world keeps every task of the challenge in, wherever it lies.
+VIEW_BBOX = "-180,-90,180,90"
+
+
+def _challenge_view(challenge_id, api_key):
+    """Every task of a challenge as features, each once.
+
+    challenge/view lists some tasks more than once, with identical rows (05.12.2026:
+    1,118 rows for the 1,053 tasks of 52916).
+    """
+    response = requests.get(
+        f"{MAPROULETTE_API}challenge/view/{challenge_id}",
+        params={"bbox": VIEW_BBOX},
+        headers={"apiKey": api_key},
+        timeout=120,
+    )
+    response.raise_for_status()
+    features, seen = [], set()
+    for feature in response.json()["features"]:
+        task = feature["properties"].get("mr_taskId", feature["properties"]["mr_taskName"])
+        if task not in seen:
+            seen.add(task)
+            features.append(feature)
+    return {"type": "FeatureCollection", "features": features}
+
 # MapRoulette's challenge states. Uploads are refused while it builds or deletes tasks.
 CHALLENGE_STATUS = {
     0: "NA",
@@ -609,11 +629,8 @@ def challenge_task_names(challenge_id, api_key):
     The name is the top-level `id` of the feature a task was built from - for
     these campaigns the Mapillary id of the detection.
     """
-    response = requests.get(
-        f"{MAPROULETTE_API}challenge/view/{challenge_id}", headers={"apiKey": api_key}, timeout=120
-    )
-    response.raise_for_status()
-    return {str(f["properties"]["mr_taskName"]): f["properties"]["mr_taskStatus"] for f in response.json()["features"]}
+    features = _challenge_view(challenge_id, api_key)["features"]
+    return {str(f["properties"]["mr_taskName"]): f["properties"]["mr_taskStatus"] for f in features}
 
 
 # Every task status as challenge/view names it.
