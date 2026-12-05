@@ -21,7 +21,7 @@ As of 2026-12-05. The counts change every day; the challenge link shows them liv
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Cycleway signs](cycleway_complete_campaign/) | [52916](https://maproulette.org/browse/challenges/52916) | 2026-12-05 | 2026-12-04 | 2026-12-05 | 1,064 | 99% | 10 | 811 | 206 | 35 | 0 | 0 | 2 |
 | [Cycleway markings](cycleway_complete_marking_campaign/) | [53882](https://maproulette.org/browse/challenges/53882) | 2026-12-05 | 2026-12-04 | 2026-12-05 | 1,080 | 55% | 411 | 392 | 86 | 34 | 0 | 0 | 157 |
-| [Access restrictions](access_restrictions_campaign/) | [54768](https://maproulette.org/browse/challenges/54768) | 2026-12-05 | 2026-12-04 | 2026-12-05 | 4,569 | 31% | 1,739 | 1,059 | 222 | 124 | 116 | 1,153 | 156 |
+| [Access restrictions](access_restrictions_campaign/) | [54768](https://maproulette.org/browse/challenges/54768) | 2026-12-05 | 2026-12-04 | 2026-12-05 | 4,569 | 44% | 1,737 | 1,061 | 222 | 124 | 0 | 0 | 1,425 |
 | [Pedestrian crossings](pedestrian_crossing_campaign/) | [53589](https://maproulette.org/browse/challenges/53589) | 2026-10-18 | 2026-10-17 | 2026-10-18 | 368 | 78% | 74 | 248 | 33 | 8 | 3 | 2 | 0 |
 | [Tempo 30 near schools](schools_tempo30_campaign/) | [52985](https://maproulette.org/browse/challenges/52985) | 2026-10-18 | 2026-10-17 | 2026-10-18 | 1,025 | 5% | 970 | 28 | 26 | 1 | 0 | 0 | 0 |
 | [Maxspeed and accidents](maxspeed_accidents_campaign/) | [57279](https://maproulette.org/browse/challenges/57279) | 2026-10-18 | 2026-10-17 | 2026-10-18 | 390 | 2% | 380 | 8 | 1 | 1 | 0 | 0 | 0 |
