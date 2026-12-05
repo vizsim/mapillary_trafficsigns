@@ -771,3 +771,42 @@ def test_challenge_view_asks_with_a_bbox_and_lists_each_task_once(monkeypatch):
     blockierend = campaign.load_challenge_tasks(52916, "key")
     assert list(blockierend["mr_taskName"]) == ["222"]
     assert calls == [{"bbox": campaign.VIEW_BBOX}] * 2
+
+
+def test_carry_over_tasks_gives_back_the_task_as_uploaded(monkeypatch):
+    skipped = {
+        "type": "Feature",
+        "geometry": {"type": "Point", "coordinates": [13.4, 52.5]},
+        "properties": {
+            "mr_taskId": 7,
+            "mr_taskName": "2553135091662426",
+            "mr_taskStatus": "Skipped",
+            "mr_taskPriority": "High",
+            "osmid": "2553135091662426",
+            "image_id": "674856271810587",
+            "Verkehrzeichen": "253",
+            "instruction": "text",
+        },
+    }
+    created = {**skipped, "properties": {**skipped["properties"], "mr_taskId": 8, "mr_taskStatus": "Created"}}
+    monkeypatch.setattr(
+        campaign.requests, "get", lambda *a, **k: _Json({"type": "FeatureCollection", "features": [skipped, created]})
+    )
+
+    features = campaign.carry_over_tasks(54768, "key", ("Skipped", "Too_Hard"), verbose=False)
+
+    assert features == [
+        {
+            "type": "Feature",
+            "id": "2553135091662426",
+            "geometry": {"type": "Point", "coordinates": [13.4, 52.5]},
+            "properties": {"image_id": "674856271810587", "Verkehrzeichen": "253", "instruction": "text"},
+        }
+    ]
+
+
+def test_add_tasks_refuses_an_id_twice():
+    collection = {"type": "FeatureCollection", "features": [{"id": "1"}]}
+    assert campaign.add_tasks(collection, [{"id": "2"}])["features"] == [{"id": "1"}, {"id": "2"}]
+    with pytest.raises(ValueError):
+        campaign.add_tasks(collection, [{"id": "1"}])

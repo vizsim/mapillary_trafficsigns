@@ -652,6 +652,45 @@ TASK_STATUS = (
 OFFENE_STATUS = ("Created", "Skipped")
 
 
+def carry_over_tasks(challenge_id, api_key, statuses, verbose=True):
+    """The tasks of a challenge in `statuses`, as features to upload again unchanged.
+
+    Since December 2026 an upload ("Update tasks") closes every open task - Created,
+    Skipped, Too_Hard - whose id is missing from the file; MapRoulette gives it
+    status 9, which challenge/view calls Disabled. A task whose id is in the file
+    keeps its status. So a campaign that wants, say, its skipped tasks left as they
+    are puts them back into the file with this.
+
+    Each feature is the task as MapRoulette holds it, without the fields it adds
+    (mr_*, and osmid, a copy of the name), so the upload changes nothing about it.
+    """
+    features = []
+    for feature in _challenge_view(challenge_id, api_key)["features"]:
+        props = feature["properties"]
+        if props["mr_taskStatus"] not in statuses:
+            continue
+        features.append(
+            {
+                "type": "Feature",
+                "id": str(props["mr_taskName"]),
+                "geometry": feature["geometry"],
+                "properties": {k: v for k, v in props.items() if not k.startswith("mr_") and k != "osmid"},
+            }
+        )
+    if verbose:
+        anzahl = f"{len(features):,}".replace(",", ".")
+        print(f"unverändert übernommen ({', '.join(statuses)}): {anzahl}")
+    return features
+
+
+def add_tasks(collection, features):
+    """`collection` with `features` appended; refuses an id that is in both."""
+    doppelt = {str(f["id"]) for f in collection["features"]} & {str(f["id"]) for f in features}
+    if doppelt:
+        raise ValueError(f"{len(doppelt)} ids twice, e.g. {sorted(doppelt)[:3]}")
+    return {**collection, "features": [*collection["features"], *features]}
+
+
 def closed_task_names(names, offene_status=OFFENE_STATUS):
     """The names of the closed tasks in {name: status} from challenge_task_names."""
     return {name for name, status in names.items() if status not in offene_status}
